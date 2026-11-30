@@ -67,7 +67,7 @@ async function makeFavicon(logo, out) {
 // Open Graph image: the logo centered on white, 1200x630.
 async function makeOgImage(logo, out) {
   if (!existsSync(logo)) return;
-  const mark = await sharp(logo).resize({ width: 960, withoutEnlargement: false }).png().toBuffer();
+  const mark = await sharp(logo).resize({ width: 960, withoutEnlargement: true }).png().toBuffer();
   await sharp({ create: { width: 1200, height: 630, channels: 4, background: { r: 255, g: 255, b: 255, alpha: 1 } } })
     .composite([{ input: mark, gravity: 'center' }])
     .flatten({ background: '#ffffff' })
@@ -161,7 +161,7 @@ export async function build(targetName = process.env.BUILD_TARGET || 'local') {
     entry.belowFold = { ...entry, lazy: true };
   }
   await makeFavicon(path.join(SRC, 'assets/img/src/logo.png'), path.join(DIST, 'assets/img/favicon.png'));
-  await makeOgImage(path.join(SRC, 'assets/img/src/logo.png'), path.join(DIST, 'assets/img/og.png'));
+  await makeOgImage(path.join(SRC, 'assets/brand/logo-hires.png'), path.join(DIST, 'assets/img/og.png'));
   for (const f of await readdir(path.join(SRC, 'assets/img'))) {
     if (f.endsWith('.svg')) {
       const name = path.basename(f, '.svg');
@@ -175,22 +175,6 @@ export async function build(targetName = process.env.BUILD_TARGET || 'local') {
     await copyFile(path.join(ROOT, 'node_modules/@fontsource/inter/files', f), path.join(DIST, 'assets/fonts', f));
   }
   await cp(path.join(SRC, 'assets/js'), path.join(DIST, 'assets/js'), { recursive: true });
-  // Hero frame sequence (npm run sequence): copied as-is; the poster is inlined as the
-  // first paint, so it never waits on a request.
-  const seqDir = path.join(SRC, 'assets/sequence');
-  let sequence = null;
-  if (existsSync(path.join(seqDir, 'manifest.json'))) {
-    const manifest = await readJson(path.join(seqDir, 'manifest.json'));
-    await cp(seqDir, path.join(DIST, 'assets/sequence'), { recursive: true });
-    const posterAvif = await readFile(path.join(seqDir, 'poster.avif'));
-    sequence = {
-      ...manifest,
-      path: `${base}/assets/sequence`,
-      posterAvif: `data:image/avif;base64,${posterAvif.toString('base64')}`,
-      posterWebp: `${base}/assets/sequence/poster.webp`,
-    };
-  }
-
   const css = await buildCss(base);
   const layout = await readFile(path.join(SRC, 'layouts/base.html'), 'utf8');
   const templates = await loadDir(path.join(SRC, 'pages'), '.html');
@@ -254,7 +238,6 @@ export async function build(targetName = process.env.BUILD_TARGET || 'local') {
       year,
       css,
       pageSchema: pageSchemaFor(page),
-      sequence,
       noindex: target.noindex,
       canonical: page.route === '/404.html' ? null : shared.site.url + page.route,
       fullTitle: `${page.title} ${shared.site.titleSuffix}`,

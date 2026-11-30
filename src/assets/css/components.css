@@ -146,19 +146,7 @@
 /* ---------- Hero ---------- */
 
 .hero {
-  padding: clamp(48px, 7vw, 104px) 0 clamp(56px, 7vw, 96px);
-  /* At least a full viewport, so the hero never ends mid-screen above the fold. */
-  min-height: 100vh;
-  min-height: 100svh;
-  /* clip, not hidden: hidden would make .hero a scroll container and break the sticky hold */
-  overflow: clip;
-}
-
-.hero__grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
-  align-items: start;
-  gap: 48px;
+  padding: clamp(64px, 9vw, 136px) 0 clamp(56px, 7vw, 104px);
 }
 
 .hero__title {
@@ -174,63 +162,6 @@
   font-size: var(--pc-text-lead);
 }
 
-.hero__stage {
-  position: relative;
-}
-
-/* Hero sequence: the cooler opens and closes as the page scrolls (hero.js). The inlined
-   poster (frame 0) paints with the HTML; the canvas takes over once frames load. The
-   browser holds the cooler with position: sticky over the spacer (.hero__travel), native,
-   so it never jitters, while hero.js sets the frame, the slide to centre, and the size.
-   Scroll itself is never pinned or slowed. */
-.hero__stage {
-  position: relative;
-}
-
-.hero__sequence {
-  position: sticky;
-  top: var(--stick-top, 0px);
-  z-index: 2;
-  width: 100%;
-  max-width: 460px;
-  margin: 0 auto;
-  transform: translate3d(var(--tx, 0px), var(--ty, 0px), 0) scale(var(--s, 1));
-}
-
-/* The length of the hold. Reserved from first paint (the js class is set in <head>), so
-   nothing below shifts; hero.js sizes it exactly. */
-.hero__travel {
-  display: none;
-}
-
-.js .hero__travel {
-  display: block;
-  height: 60vh;
-  height: 60svh;
-}
-
-.hero__sequence img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-}
-
-.hero__canvas {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  opacity: 0;
-}
-
-.hero__sequence.is-live .hero__canvas {
-  opacity: 1;
-}
-
-.hero__sequence.is-live img {
-  visibility: hidden;
-}
 
 /* ---------- Cards ---------- */
 
@@ -725,15 +656,6 @@
 /* ---------- Responsive ---------- */
 
 @media (max-width: 1023px) {
-  .hero__grid {
-    grid-template-columns: 1fr;
-    gap: 24px;
-  }
-
-  .hero__sequence {
-    max-width: 380px;
-  }
-
   .site-footer__inner {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -818,10 +740,6 @@
     gap: 32px;
   }
 
-  .hero__sequence {
-    max-width: 320px;
-  }
-
   .site-footer__inner {
     grid-template-columns: 1fr;
   }
@@ -881,15 +799,6 @@
     opacity: 1;
     transform: none;
     transition: none;
-  }
-
-  .hero__sequence {
-    position: relative;
-    transform: none;
-  }
-
-  .js .hero__travel {
-    display: none;
   }
 
   html {

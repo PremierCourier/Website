@@ -1,4 +1,4 @@
-// Scroll reveals (once, on entry). The hero cooler's motion lives in hero.js.
+// Scroll reveals (once, on entry).
 // prefers-reduced-motion: everything renders in its final state and nothing moves.
 (function () {
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;

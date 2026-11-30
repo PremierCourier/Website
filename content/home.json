@@ -2,15 +2,11 @@
   "route": "/",
   "template": "home",
   "status": "proposed",
-  "scripts": [
-    "hero.js"
-  ],
   "title": "Medical Courier, Central & Northern Arizona",
   "description": "Arizona's trusted medical and business courier. On time, every time, 24/7, including holidays, and a real person answers the phone.",
   "hero": {
     "eyebrow": "Medical and business courier · Prescott, Arizona",
-    "lead": "Premier Courier Services is the trusted medical and business courier for Central and Northern Arizona. On time, every time, 24/7, including holidays.",
-    "sequenceAlt": "Premier Courier's sealed blue transport cooler with the P mark"
+    "lead": "Premier Courier Services is the trusted medical and business courier for Central and Northern Arizona. On time, every time, 24/7, including holidays."
   },
   "intro": {
     "heading": "Serving Central and Northern Arizona since 1999. Owned and operated by Alanna since 2014.",

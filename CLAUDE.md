@@ -8,9 +8,9 @@ Read this file fully before writing code. `@docs/brand-guide-internal.md` and `@
 
 - **Repo:** `C:\dev\pcaz-website` locally (moved out of OneDrive — never work from OneDrive; its sync caused build races). Remote `https://github.com/PremierCourier/Website` (private), branch `main`. Local and remote in sync.
 - **Live:** preview only, at https://premiercourier.github.io/Website/ (noindex, no custom domain). Every push to `main` redeploys it (~2 min). Verified: all 18 pages 200, hero plays on laptop and phone, no source file reachable.
-- **Built:** all 18 routes (all `status: proposed`), the scroll-scrubbed cooler hero (72 desktop / 24 mobile frames, with the tube rack), the quote form, the Azure Function code (`functions/quote/`, 14 unit tests passing — **not deployed**), the DNS runbook, and Alanna's review list (`docs/review-for-alanna.md`).
+- **Built:** all 18 routes (all `status: proposed`), a text-only home hero (the cooler sequence was removed 2026-11-30), the quote form, the Azure Function code (`functions/quote/`, 14 unit tests passing — **not deployed**), the DNS runbook, and Alanna's review list (`docs/review-for-alanna.md`).
 - **Blocking launch:** Alanna's review and written approval of every page; the Azure Function deployed and wired (see Open items); Twilio A2P 10DLC registration; the DNS cutover (`docs/dns-cutover.md`).
-- **Latest Lighthouse** (2026-09-23; mobile / desktop, all 18 pages pass): home 99 / 100, LCP 1.8 s / 0.5 s; every page LCP 1.7–1.8 s mobile. Hero frames fetched: mobile 321 KB (budget 900 KB), desktop 1,388 KB (budget 3.5 MB). The logo is the original mark (288 px, padding trimmed); the AI-redrawn sharper version was rejected as too glossy. At 600 px the redrawn logo had pushed mobile LCP to 2.1 s.
+- **Latest Lighthouse** (2026-09-23; mobile / desktop, all 18 pages pass): home 99 / 100, LCP 1.8 s / 0.5 s; every page LCP 1.7–1.8 s mobile. Hero frames fetched: mobile 321 KB (budget 900 KB), desktop 1,388 KB (budget 3.5 MB). The logo is the original mark, upscaled 4× with Real-ESRGAN (2026-11-30) from the 320 px original: `src/assets/brand/logo-hires.png` (1152×272, also the source of `og.png`) and `src/assets/img/src/logo.png` (400 px, for the header and footer). The AI-redrawn version was rejected as too glossy. At 600 px the redrawn logo had pushed mobile LCP to 2.1 s.
 
 ## Non-negotiables
 
@@ -23,8 +23,8 @@ Read this file fully before writing code. `@docs/brand-guide-internal.md` and `@
 
 ## Stack
 
-- Node 20+, no framework. Plain HTML templates + CSS + minimal vanilla JS (nav toggle, form submit, scroll reveals, hero frame scrub). No React, no Tailwind, no client-side routing, no animation libraries.
-- Build: `scripts/build.js` — renders `src/pages/*.html` through `src/layouts/base.html` with a small `{{ }}` template engine (`scripts/lib/template.js`: vars, `{{{raw}}}`, `{{> partial}}`, `#if/#unless/#each`), injects `content/*.json`, copies `src/assets/`, optimizes images (`sharp`: AVIF/WebP/fallback, converts any colour profile to sRGB, strips all metadata, adds a 480px variant with `srcset` for wide images), copies the hero frames, inlines the hero poster, emits `sitemap.xml`, `robots.txt`, `llms.txt`, `404.html`, and `CNAME` (production only). Targets: `local` (dev, Lighthouse), `preview` (base `/Website`, noindex), `production` (CNAME, indexable, refuses unless every page is `approved`).
+- Node 20+, no framework. Plain HTML templates + CSS + minimal vanilla JS (nav toggle, form submit, scroll reveals). No React, no Tailwind, no client-side routing, no animation libraries.
+- Build: `scripts/build.js` — renders `src/pages/*.html` through `src/layouts/base.html` with a small `{{ }}` template engine (`scripts/lib/template.js`: vars, `{{{raw}}}`, `{{> partial}}`, `#if/#unless/#each`), injects `content/*.json`, copies `src/assets/`, optimizes images (`sharp`: AVIF/WebP/fallback, converts any colour profile to sRGB, strips all metadata, adds a 480px variant with `srcset` for wide images), emits `sitemap.xml`, `robots.txt`, `llms.txt`, `404.html`, and `CNAME` (production only). Targets: `local` (dev, Lighthouse), `preview` (base `/Website`, noindex), `production` (CNAME, indexable, refuses unless every page is `approved`).
 - Page status: every page's content JSON carries `"status": "proposed"` or `"status": "approved"`. `npm run build` builds every page; the production deploy refuses to publish if any page is not `approved`. The preview publishes proposed pages so Alanna can review them.
 - Output: `dist/`. Committed by CI only.
 - Quote form backend: Azure Function app `pcaz-quote` (`functions/quote/`, Node), fronted by the custom domain `quote.premiercourieraz.com` (CNAME at Squarespace) so the `azurewebsites.net` hostname never appears in page source. It sends email to alanna@premiercourieraz.com and SMS via Twilio to Alanna's mobile. Secrets in Function App settings only; never in this repo.
@@ -59,7 +59,7 @@ src/pages/        one template per route (see Pages)
 src/partials/     cta-bar, service-card, area-list, testimonial, how-we-handle, picture
 src/assets/css/   tokens.css, base.css, components.css — tokens.css is the only place colors/fonts are defined
 src/assets/img/   originals in img/src/, never committed larger than 4 MB, never with EXIF
-src/assets/js/    nav.js, motion.js (reveals), hero.js (frame scrub), quote-form.js
+src/assets/js/    nav.js, motion.js (reveals), quote-form.js
 scripts/          build.js, audit.js, images.js, sequence.js, stills.js, dev.js, deploy.js, lighthouse.js, lib/
 design/           frame production sources (outside the build; see the 3D section)
 functions/quote/  Azure Function (separate deploy; see functions/quote/README.md)
@@ -101,6 +101,9 @@ Reference feel: superpower.com (Daybreak Studio) — white canvas, one type fami
 - Current photos (About page) are the ones already published on the Squarespace site: Travis, Alanna, and drivers Johnna, Dave, Sherry, Brandon, Sergio, Zaine (that order, per Alanna) — cropped 4:5, converted from Display P3 to sRGB (converting, never just dropping the profile, or skin tones shift), metadata stripped. Johnna's published photo was taken inside what looks like a client facility; it is used as a tight head-and-shoulders crop that shows no badge, label, or signage beyond a generic exit sign. Replace it with a neutral-background photo when one arrives.
 
 ### 3D (scroll-scrubbed frame sequences — no 3D runtime)
+
+> **Removed from the site 2026-11-30** at the project lead's instruction: the home hero is text only, and `hero.js`, `src/assets/sequence/`, and the hero sequence CSS are gone. The Blender source and `npm run sequence` stay in `design/` and `scripts/` in case it returns; everything below describes the retired build.
+
 
 - Technique: pre-rendered frame sequence drawn to a `<canvas>`, frame index driven by scroll position within the hero (the Apple AirPods pattern). No Three.js, no WebGL, no glTF, no Blender in the build.
 - Subjects are Premier Courier's own objects, nothing generic: (1) the sealed blue transport cooler with the P mark — home hero: closed on white at scroll 0, opens into its layers (lid, insulated body, cold packs, and — side by side — a rack of six empty, capped, unlabeled tubes and one sealed plain opaque pouch) mid-hero, closes again by the time the phone element is reached; (2) a relief map of the five counties in the brand blues with route lines — coverage band: flat at entry, rises into relief over a short scroll. No people, no vehicles, no abstract "tech" geometry.
@@ -187,7 +190,7 @@ Account owner / project lead:
 Alanna (full list in `docs/review-for-alanna.md`, which starts with the preview link):
 - Approve or change every page (all 18 are `proposed`); design proposals (Inter only, 3D cooler with tubes, no gradients, all-blue call buttons, no copper); every line of newly composed copy.
 - Facts: founding year is confirmed as 1999 (on the site and in schema); formal HIPAA training (until then "HIPAA-compliant handling" only); chain of custody, signature on delivery, temperature-appropriate transport (kept off the site).
-- Photos OK to reuse; a new photo of Johnna. The photoshoot hasn't happened yet: until it does, the cooler hero carries the home page, and the new photos go on the service and About pages once they arrive.
+- Photos OK to reuse; a new photo of Johnna. The photoshoot hasn't happened yet: until it does, the home hero is text only, and the new photos go on the service and About pages once they arrive.
 - The original/vector P mark (the only copy is 40×59 px cropped from the logo PNG, soft on the cooler and envelope seal); otherwise approval to have it traced.
 - Quote requests by email + text; the privacy page statements; one true, non-identifying local line per area page (the five area pages are ~90% identical now); an analytics provider, if any.
 - Alanna's mobile number for SMS: set in Azure Function settings by Hemang; never in repo.

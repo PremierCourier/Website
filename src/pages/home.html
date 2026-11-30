@@ -1,5 +1,5 @@
 <section class="hero" aria-labelledby="hero-heading">
-  <div class="container hero__grid">
+  <div class="container">
     <div class="hero__copy">
       <p class="eyebrow">{{ page.hero.eyebrow }}</p>
       <h1 class="hero__title" id="hero-heading">{{ site.brandLine }}</h1>
@@ -8,19 +8,6 @@
         {{#if exists./quote/}}<a class="button button--primary" href="{{ base }}/quote/">{{ cta.quote }}</a>{{/if}}
         <a class="button button--secondary" href="tel:{{ phone.tel }}">Call {{ phone.display }}</a>
       </div>
-    </div>
-    <div class="hero__stage">
-      {{#if sequence}}<div class="hero__sequence" data-sequence data-path="{{ sequence.path }}"
-           data-desktop-frames="{{ sequence.desktop.frames }}" data-mobile-frames="{{ sequence.mobile.frames }}"
-           data-desktop-width="{{ sequence.desktop.width }}" data-mobile-width="{{ sequence.mobile.width }}"
-           style="aspect-ratio: {{ sequence.desktop.width }} / {{ sequence.desktop.height }}">
-        <picture>
-          <source type="image/avif" srcset="{{{ sequence.posterAvif }}}">
-          <img class="hero__poster" src="{{ sequence.posterWebp }}" alt="{{ page.hero.sequenceAlt }}" width="{{ sequence.mobile.width }}" height="{{ sequence.mobile.height }}" decoding="async">
-        </picture>
-        <canvas class="hero__canvas" aria-hidden="true"></canvas>
-      </div>
-      <div class="hero__travel" aria-hidden="true"></div>{{/if}}
     </div>
   </div>
 </section>
