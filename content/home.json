@@ -79,24 +79,7 @@
   },
   "testimonials": {
     "heading": "What customers say",
-    "items": [
-      {
-        "name": "Alex Castaneda",
-        "quote": "I've had an outstanding experience with Premier Courier Services! Their team is professional, punctual, and incredibly reliable. From urgent same-day deliveries to scheduled logistics, they've consistently exceeded expectations. Communication is clear and prompt, and their attention to detail ensures that packages arrive on time and in perfect condition. It's rare to find a courier service that combines efficiency with such friendly and personalized customer service. Highly recommended for anyone looking for dependable and top-notch courier solutions!"
-      },
-      {
-        "name": "Jacob Konigseder",
-        "quote": "A review honestly can't say enough about them, they were simply beyond amazing. Let's face it, we expect every business we work with to be professional. This level was just exceptional! An incredible degree of service from start to finish and most importantly communication that alleviates any doubt, concern, or worry. Personal service that made you feel like you were there along during the process. I specifically needed this service to tranpsort two large items that were basically unexpectedly freight and they managed without issues and with unmatched helpfulness. I would recommend them to anyone in a heartbeat."
-      },
-      {
-        "name": "Suzanne Sullivan",
-        "quote": "Alanna at Premier Courier services has always been professional and able to meet any courier needs in a timely manner."
-      },
-      {
-        "name": "JJ Bullard",
-        "quote": "Quick response and scheduling! Super flexible and easy to work with."
-      }
-    ]
+    "more": "Read every review on Google"
   },
   "coverage": {
     "heading": "Based in Prescott. Serving five Arizona counties.",

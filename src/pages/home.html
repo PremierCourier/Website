@@ -34,8 +34,9 @@
   <div class="container">
     <h2 class="section__heading reveal" id="testimonials-heading">{{ page.testimonials.heading }}</h2>
     <div class="testimonials">
-      {{#each page.testimonials.items}}{{> testimonial }}{{/each}}
+      {{#each reviews.items}}{{> testimonial }}{{/each}}
     </div>
+    <p class="testimonials__more reveal"><a href="{{ site.reviewsUrl }}" rel="noopener">{{ page.testimonials.more }}</a></p>
   </div>
 </section>
 

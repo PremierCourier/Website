@@ -239,15 +239,14 @@
 /* ---------- Testimonials ---------- */
 
 .testimonials {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 24px;
+  columns: 2;
+  column-gap: 24px;
   margin-top: 40px;
-  align-items: start;
 }
 
 .testimonial {
-  margin: 0;
+  break-inside: avoid;
+  margin: 0 0 24px;
   padding: 28px;
   background: var(--pc-bg-alt);
   border-radius: var(--pc-radius);
@@ -258,12 +257,21 @@
   font-size: var(--pc-text-body);
 }
 
-.testimonial__quote p::before {
+.testimonial__quote p + p {
+  margin-top: 0.4em;
+}
+
+.testimonial__quote p:first-child::before {
   content: '\201C';
 }
 
-.testimonial__quote p::after {
+.testimonial__quote p:last-child::after {
   content: '\201D';
+}
+
+.testimonials__more {
+  margin-top: 8px;
+  font-weight: 700;
 }
 
 .testimonial__name {
@@ -731,9 +739,12 @@
   }
 
   .points,
-  .testimonials,
   .split {
     grid-template-columns: 1fr;
+  }
+
+  .testimonials {
+    columns: 1;
   }
 
   .profile {

@@ -1,0 +1,75 @@
+{
+  "source": "Google Business Profile",
+  "items": [
+    {
+      "id": "seed-1",
+      "name": "Nicole Gilson",
+      "rating": 5,
+      "created": null,
+      "text": "Alanna & her team are an amazing group of people. We’ve had a great experience with this courier service. They have excellent communication, are quick and reliable, and the couriers are always friendly and professional. They consistently go above and beyond to make sure everything gets where it needs to go. We truly appreciate their service and the effort they put in every day!"
+    },
+    {
+      "id": "seed-2",
+      "name": "Lindsey Banghart",
+      "rating": 5,
+      "created": null,
+      "text": "Every time I have dealt with Alanna and her team, they have been amazing! Give them a try."
+    },
+    {
+      "id": "seed-3",
+      "name": "Michelle Roman",
+      "rating": 5,
+      "created": null,
+      "text": "Alanna and her staff are the best Fast, friendly, and professional from start to finish Made the entire process easy and stress-free 100% reliable!!!"
+    },
+    {
+      "id": "seed-4",
+      "name": "Tara",
+      "rating": 5,
+      "created": null,
+      "text": "Highly recommend! I have been using this service for years!"
+    },
+    {
+      "id": "seed-5",
+      "name": "Brian Culhane",
+      "rating": 5,
+      "created": null,
+      "text": "I really needed something couriered from Sedona to Phoenix at a late hour and only Premier could do it. I called many other companies and none of them could deliver the goods!"
+    },
+    {
+      "id": "seed-6",
+      "name": "Jim E",
+      "rating": 5,
+      "created": null,
+      "text": "Needed a document from Prescott to PHX. Called at 730pm and the document was to me by 1pm the next day. Easy communication and seamless transaction."
+    },
+    {
+      "id": "seed-7",
+      "name": "Jacob Konigseder",
+      "rating": 5,
+      "created": null,
+      "text": "A review honestly can't say enough about them, they were simply beyond amazing. Let's face it, we expect every business we work with to be professional. This level was just exceptional! An incredible degree of service from start to finish and most importantly communication that alleviates any doubt, concern, or worry. Personal service that made you feel like you were there along during the process. I specifically needed this service to tranpsort two large items that were basically unexpectedly freight and they managed without issues and with unmatched helpfulness. I would recommend them to anyone in a heartbeat."
+    },
+    {
+      "id": "seed-8",
+      "name": "Alex Castaneda",
+      "rating": 5,
+      "created": null,
+      "text": "I've had an outstanding experience with Premier Courier Services! Their team is professional, punctual, and incredibly reliable. From urgent same-day deliveries to scheduled logistics, they've consistently exceeded expectations. Communication is clear and prompt, and their attention to detail ensures that packages arrive on time and in perfect condition. It's rare to find a courier service that combines efficiency with such friendly and personalized customer service. Highly recommended for anyone looking for dependable and top-notch courier solutions!"
+    },
+    {
+      "id": "seed-9",
+      "name": "Suzanne Sullivan",
+      "rating": 5,
+      "created": null,
+      "text": "Alanna at Premier Courier services has always been professional and able to meet any courier needs in a timely manner."
+    },
+    {
+      "id": "seed-10",
+      "name": "JJ Bullard",
+      "rating": 5,
+      "created": null,
+      "text": "Quick response and scheduling !\nSuper flexible and easy to work with 😎"
+    }
+  ]
+}

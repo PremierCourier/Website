@@ -1,4 +1,4 @@
 <figure class="testimonial reveal" data-verbatim>
-  <blockquote class="testimonial__quote"><p>{{ quote }}</p></blockquote>
+  <blockquote class="testimonial__quote">{{#each paragraphs}}<p>{{ this }}</p>{{/each}}</blockquote>
   <figcaption class="testimonial__name">{{ name }}</figcaption>
 </figure>

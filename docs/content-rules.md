@@ -31,7 +31,7 @@ The only source of facts, claims, and verbatim copy for this site. `npm run audi
 | "HIPAA-trained" | Unconfirmed whether formal training exists. Use "HIPAA-compliant handling" |
 | Any on-time percentage, delivery count, years-of-service figure for a driver | No approved number exists |
 | The proposed first-person line "No answering service. When you call, you get the owner." | Withdrawn — the site no longer says the owner answers |
-| Any new testimonial not listed below | Needs the customer's approval for public use |
+| Testimonials from anywhere other than the Google sync | Needs the customer's approval for public use. Google reviews follow Customer reviews below |
 | Chain of custody | Process claim, unconfirmed. Not on `/how-we-handle-it/` or anywhere else until Alanna confirms |
 | Temperature-appropriate transport | Process claim, unconfirmed. Same |
 | Signature on delivery | Process claim, unconfirmed. Same — including the legal-and-financial service page |
@@ -137,23 +137,15 @@ As a small business owner, I highly value personal connections and strive to get
 
 I look forward to the opportunity to meet with you soon and discuss how we can establish a successful partnership.
 
-## Approved testimonials (verbatim from the current site; one spelling correction noted)
+## Customer reviews ("What customers say")
 
-**Alex Castaneda**
-"I've had an outstanding experience with Premier Courier Services! Their team is professional, punctual, and incredibly reliable. From urgent same-day deliveries to scheduled logistics, they've consistently exceeded expectations. Communication is clear and prompt, and their attention to detail ensures that packages arrive on time and in perfect condition. It's rare to find a courier service that combines efficiency with such friendly and personalized customer service. Highly recommended for anyone looking for dependable and top-notch courier solutions!"
+Published automatically from the Google Business Profile (decided 2026-11-30): `scripts/reviews.js` syncs weekly into `content/data/reviews.json`, and the home page shows every review with text, newest first. This replaces the earlier rule that each testimonial needed separate approval.
 
-**Jacob Konigseder**
-"A review honestly can't say enough about them, they were simply beyond amazing. Let's face it, we expect every business we work with to be professional. This level was just exceptional! An incredible degree of service from start to finish and most importantly communication that alleviates any doubt, concern, or worry. Personal service that made you feel like you were there along during the process. I specifically needed this service to tranpsort two large items that were basically unexpectedly freight and they managed without issues and with unmatched helpfulness. I would recommend them to anyone in a heartbeat."
-
-(The misspelling "tranpsort" is the customer's own text. Leave it, or use a shortened excerpt that ends before it. Do not silently correct a customer's words.)
-
-**Suzanne Sullivan**
-"Alanna at Premier Courier services has always been professional and able to meet any courier needs in a timely manner."
-
-(Correction applied: the current site spells the owner's name "Alana" here. "Alanna" is the correct spelling of the business owner's name; this is a proper-noun correction, not an edit to the customer's opinion.)
-
-**JJ Bullard**
-"Quick response and scheduling! Super flexible and easy to work with."
+- Verbatim, including the customer's spelling, punctuation, and emoji. The one correction is the owner's name: "Alana" becomes "Alanna" (a proper noun, not the customer's opinion).
+- Star-only reviews are not shown. Google's machine translations are dropped in favor of the reviewer's original words.
+- A review containing a forbidden string (below) is skipped and reported by the sync, never edited.
+- No star rating, review count, or `aggregateRating` in schema. The section links to the Google profile instead.
+- Reviews are exempt from the exclamation-point limit and Restricted language, not from Forbidden strings.
 
 ## Who-we-serve copy (verbatim from the current site, approved)
 
@@ -223,4 +215,4 @@ Order on the site: medical audiences first (Hospitals, Labs, Emergency Rooms, Op
 }
 ```
 
-Each page emits this node inside one `@graph` block, followed by a `BreadcrumbList` (every page except home and 404) and, on service pages, a `Service` node whose `provider` references `#business`. `sameAs` lists the business's own profiles (Google Business Profile, Yelp, LinkedIn) and is omitted while empty. `foundingDate` is "1999" (the audit requires exactly that). No `streetAddress`. No `aggregateRating` — the four testimonials are not a rating source.
+Each page emits this node inside one `@graph` block, followed by a `BreadcrumbList` (every page except home and 404) and, on service pages, a `Service` node whose `provider` references `#business`. `sameAs` lists the business's own profiles (Google Business Profile, Yelp, LinkedIn) and is omitted while empty. `foundingDate` is "1999" (the audit requires exactly that). No `streetAddress`. No `aggregateRating`: reviews on the business's own site are not a rating source.

@@ -1,0 +1,65 @@
+name: Sync Google reviews
+
+# Weekly: pulls Google reviews into content/data/reviews.json (scripts/reviews.js). When they
+# changed, commits the file and redeploys right away, because a push made with GITHUB_TOKEN
+# does not trigger the other deploy workflows.
+#   Before launch (LAUNCHED unset): redeploys the preview.
+#   After launch (LAUNCHED = true): redeploys production. Reviews publish automatically by
+#   design; every page is already approved, and the build still refuses one that is not.
+#
+# Repository secrets (Settings → Secrets and variables → Actions):
+#   GBP_CLIENT_ID, GBP_CLIENT_SECRET, GBP_REFRESH_TOKEN  required
+#   GBP_ACCOUNT, GBP_LOCATION                            optional, e.g. accounts/123, locations/456
+
+on:
+  schedule:
+    - cron: '23 9 * * 1' # Mondays 09:23 UTC (02:23 Arizona)
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-pages
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - name: Fetch reviews
+        run: npm run reviews
+        env:
+          GBP_CLIENT_ID: ${{ secrets.GBP_CLIENT_ID }}
+          GBP_CLIENT_SECRET: ${{ secrets.GBP_CLIENT_SECRET }}
+          GBP_REFRESH_TOKEN: ${{ secrets.GBP_REFRESH_TOKEN }}
+          GBP_ACCOUNT: ${{ secrets.GBP_ACCOUNT }}
+          GBP_LOCATION: ${{ secrets.GBP_LOCATION }}
+      - name: Commit if changed
+        id: commit
+        run: |
+          if git diff --quiet -- content/data/reviews.json; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git -c user.name="Premier Courier" -c user.email="support@premiercourieraz.com" \
+            commit -q -m "Update customer reviews from Google" -- content/data/reviews.json
+          git push -q origin HEAD:main
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+      - name: Redeploy preview
+        if: steps.commit.outputs.changed == 'true' && vars.LAUNCHED != 'true'
+        run: npm run deploy:preview
+        env:
+          DEPLOY_REMOTE: https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git
+      - name: Redeploy production
+        if: steps.commit.outputs.changed == 'true' && vars.LAUNCHED == 'true'
+        run: npm run deploy
+        env:
+          APPROVED: '1'
+          DEPLOY_REMOTE: https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git

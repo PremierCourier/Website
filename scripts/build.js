@@ -118,6 +118,15 @@ export async function build(targetName = process.env.BUILD_TARGET || 'local') {
 
   // Content
   const shared = await readJson(path.join(CONTENT, 'shared.json'));
+  // Customer reviews (scripts/reviews.js keeps content/data/reviews.json in sync with Google).
+  const reviewsFile = path.join(CONTENT, 'data/reviews.json');
+  const reviewsData = existsSync(reviewsFile) ? await readJson(reviewsFile) : { items: [] };
+  const reviews = {
+    items: reviewsData.items.map((r) => {
+      if (!r.name?.trim() || !r.text?.trim()) throw new Error(`content/data/reviews.json: review ${r.id} needs a name and text`);
+      return { name: r.name, paragraphs: r.text.split('\n').map((l) => l.trim()).filter(Boolean) };
+    }),
+  };
   const pages = [];
   for (const f of (await readdir(CONTENT)).filter((f) => f.endsWith('.json') && f !== 'shared.json')) {
     const page = await readJson(path.join(CONTENT, f));
@@ -238,6 +247,7 @@ export async function build(targetName = process.env.BUILD_TARGET || 'local') {
       year,
       css,
       pageSchema: pageSchemaFor(page),
+      reviews,
       noindex: target.noindex,
       canonical: page.route === '/404.html' ? null : shared.site.url + page.route,
       fullTitle: `${page.title} ${shared.site.titleSuffix}`,

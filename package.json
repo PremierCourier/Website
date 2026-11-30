@@ -15,7 +15,8 @@
     "stills": "node scripts/stills.js",
     "sequence": "node scripts/sequence.js",
     "deploy:preview": "node scripts/deploy.js preview",
-    "deploy": "node scripts/deploy.js production"
+    "deploy": "node scripts/deploy.js production",
+    "reviews": "node scripts/reviews.js"
   },
   "devDependencies": {
     "@fontsource/inter": "^5.3.0",

@@ -93,3 +93,4 @@ Built only from approved facts and phrases; each line still needs Alanna's OK.
 - [x] **Profile links**: Yelp and Google Business Profile are connected to the site. Please send the LinkedIn company page link too, if there is one.
 - [ ] **Home page top**: the animated blue cooler is gone; the top of the home page is now the headline, the short description, and the two buttons.
 - [ ] **Logo**: the same original logo, now sharpened to a higher resolution so it stays crisp on phones and high-resolution screens.
+- [ ] **Customer reviews**: "What customers say" now shows all 10 of your Google reviews that have written comments, word for word, newest first, with a link to your Google page. New Google reviews will appear on the site automatically each week.
