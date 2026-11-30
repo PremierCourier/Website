@@ -2,10 +2,10 @@
   "route": "/areas/prescott/",
   "template": "area",
   "status": "proposed",
-  "title": "Courier in Prescott, AZ",
-  "description": "Medical and business courier based in Prescott, serving Yavapai County 24/7, including holidays. Call (928) 533-3585. A real person answers.",
+  "title": "Medical & Business Courier in Prescott, AZ",
+  "description": "Prescott medical and business courier serving Yavapai County 24/7, including holidays. Specimens, trays, medications, documents. Call (928) 533-3585.",
   "eyebrow": "Service area",
-  "heading": "Based in Prescott.",
+  "heading": "Medical and business courier, based in Prescott.",
   "lead": "Premier Courier is based in Prescott and runs medical and business deliveries across Yavapai County: Prescott Valley, Chino Valley, Sedona, Cottonwood, and Jerome.",
   "county": "Yavapai County",
   "towns": [
@@ -29,6 +29,11 @@
       "route": "/services/hospital-or-and-sterile-processing/"
     },
     {
+      "name": "STAT and after-hours runs",
+      "line": "Urgent medical deliveries day or night, including holidays.",
+      "route": "/services/stat-and-after-hours/"
+    },
+    {
       "name": "Pharmacy delivery",
       "line": "Prompt, discreet delivery of time-sensitive medications.",
       "route": "/services/pharmacy-delivery/"
@@ -47,5 +52,44 @@
   "coverageHeading": "All five counties",
   "closing": {
     "heading": "Call (928) 533-3585. A real person answers."
-  }
+  },
+  "body": {
+    "heading": "Prescott is home",
+    "paragraphs": [
+      "Premier Courier has served Central and Northern Arizona from Prescott since 1999, and has been owned and operated by Alanna since 2014. Prescott is where our drivers start and end their runs, and Yavapai County is where most of our scheduled routes live.",
+      "Hospitals, labs, pharmacies, physician and dental offices, law firms, and accountant offices across Prescott, Prescott Valley, Chino Valley, Sedona, Cottonwood, and Jerome rely on us for specimens, surgical trays, medications, and confidential documents. Some runs are scheduled every day. Others come in at 2 a.m. on a holiday.",
+      "Business doesn't stop at 5 p.m., on weekends, or on holidays. Neither do we."
+    ]
+  },
+  "faq": {
+    "heading": "Questions about courier service in Prescott",
+    "items": [
+      {
+        "q": "Do you run in Prescott after hours and on holidays?",
+        "a": "Yes. Premier Courier runs 24 hours a day, 7 days a week, including holidays, across Yavapai County. Call (928) 533-3585 at any hour and a real person answers."
+      },
+      {
+        "q": "What can you carry in Prescott?",
+        "a": "Specimens, blood products, platelets, surgical trays, sterilized instruments, pharmaceuticals, dental impressions and lab work, records and supplies, and legal and financial documents."
+      },
+      {
+        "q": "Which towns are included?",
+        "a": "Prescott, Prescott Valley, Chino Valley, Sedona, Cottonwood, and Jerome, in Yavapai County. We also serve Coconino, Maricopa, Pima, and Mohave counties."
+      },
+      {
+        "q": "How do I set up a regular route?",
+        "a": "Call (928) 533-3585 or request a quote online and ask for a scheduled route. Scheduled routes run without reminders."
+      },
+      {
+        "q": "How are medical items handled?",
+        "a": "Every item gets HIPAA-compliant handling from friendly, meticulous drivers your staff will know by name. We treat every item with the utmost care, no matter its value."
+      }
+    ]
+  },
+  "breadcrumb": [
+    {
+      "name": "Prescott",
+      "route": "/areas/prescott/"
+    }
+  ]
 }

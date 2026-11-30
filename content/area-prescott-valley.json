@@ -1,0 +1,91 @@
+{
+  "route": "/areas/prescott-valley/",
+  "template": "area",
+  "status": "proposed",
+  "title": "Courier in Prescott Valley & Chino Valley, AZ",
+  "description": "Courier for Prescott Valley and Chino Valley, 24/7 including holidays. Specimens, trays, medications, and documents. Call (928) 533-3585.",
+  "eyebrow": "Service area",
+  "heading": "Medical and business courier in Prescott Valley and Chino Valley.",
+  "lead": "Medical and business deliveries across Prescott Valley and Chino Valley, from a courier based right next door in Prescott.",
+  "county": "Yavapai County",
+  "towns": [
+    "Prescott Valley",
+    "Chino Valley"
+  ],
+  "servicesHeading": "What we carry",
+  "services": [
+    {
+      "name": "Specimen and lab transport",
+      "line": "Specimens, blood products, and platelets on the lab’s schedule.",
+      "route": "/services/specimen-and-lab-transport/"
+    },
+    {
+      "name": "Hospital, OR, and sterile processing",
+      "line": "Surgical trays, sterilized instruments, and urgent surgical supply runs.",
+      "route": "/services/hospital-or-and-sterile-processing/"
+    },
+    {
+      "name": "STAT and after-hours runs",
+      "line": "Urgent medical deliveries day or night, including holidays.",
+      "route": "/services/stat-and-after-hours/"
+    },
+    {
+      "name": "Pharmacy delivery",
+      "line": "Prompt, discreet delivery of time-sensitive medications.",
+      "route": "/services/pharmacy-delivery/"
+    },
+    {
+      "name": "Clinic and dental delivery",
+      "line": "Specimens, records, supplies, impressions, and lab work.",
+      "route": "/services/clinic-and-dental-delivery/"
+    },
+    {
+      "name": "Legal and financial documents",
+      "line": "Same-day, discreet delivery of filings and confidential documents.",
+      "route": "/services/legal-and-financial-documents/"
+    }
+  ],
+  "coverageHeading": "All five counties",
+  "closing": {
+    "heading": "Call (928) 533-3585. A real person answers."
+  },
+  "body": {
+    "heading": "Right next door",
+    "paragraphs": [
+      "Premier Courier is based in Prescott and has served the Prescott Valley and Chino Valley area since 1999. Hospitals, labs, pharmacies, physician and dental offices, law firms, and accountant offices here use us for scheduled routes and urgent runs alike.",
+      "We carry specimens, blood products, platelets, surgical trays, sterilized instruments, time-sensitive medications, dental impressions and lab work, and legal and financial documents. Every item gets HIPAA-compliant handling from drivers your staff will know by name.",
+      "We run 24 hours a day, including holidays, and when you call, a real person answers."
+    ]
+  },
+  "faq": {
+    "heading": "Questions about courier service in Prescott Valley",
+    "items": [
+      {
+        "q": "Do you run in Prescott Valley after hours and on holidays?",
+        "a": "Yes. Premier Courier runs 24 hours a day, 7 days a week, including holidays, across Yavapai County. Call (928) 533-3585 at any hour and a real person answers."
+      },
+      {
+        "q": "What can you carry in Prescott Valley?",
+        "a": "Specimens, blood products, platelets, surgical trays, sterilized instruments, pharmaceuticals, dental impressions and lab work, records and supplies, and legal and financial documents."
+      },
+      {
+        "q": "Which towns are included?",
+        "a": "Prescott Valley and Chino Valley, in Yavapai County. We also serve Coconino, Maricopa, Pima, and Mohave counties."
+      },
+      {
+        "q": "How do I set up a regular route?",
+        "a": "Call (928) 533-3585 or request a quote online and ask for a scheduled route. Scheduled routes run without reminders."
+      },
+      {
+        "q": "How are medical items handled?",
+        "a": "Every item gets HIPAA-compliant handling from friendly, meticulous drivers your staff will know by name. We treat every item with the utmost care, no matter its value."
+      }
+    ]
+  },
+  "breadcrumb": [
+    {
+      "name": "Prescott Valley",
+      "route": "/areas/prescott-valley/"
+    }
+  ]
+}

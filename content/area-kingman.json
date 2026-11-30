@@ -2,10 +2,10 @@
   "route": "/areas/kingman/",
   "template": "area",
   "status": "proposed",
-  "title": "Courier in Kingman, AZ",
-  "description": "Medical and business courier serving Kingman and Mohave County 24/7, including holidays. Call (928) 533-3585.",
+  "title": "Medical & Business Courier in Kingman, AZ",
+  "description": "Medical and business courier to and from Kingman and Mohave County, 24/7 including holidays. Specimens, trays, medications, documents. Call (928) 533-3585.",
   "eyebrow": "Service area",
-  "heading": "Kingman and Mohave County.",
+  "heading": "Medical and business courier for Kingman and Mohave County.",
   "lead": "Medical and business deliveries to and from Kingman, 24 hours a day, including holidays.",
   "county": "Mohave County",
   "towns": [
@@ -22,6 +22,11 @@
       "name": "Hospital, OR, and sterile processing",
       "line": "Surgical trays, sterilized instruments, and urgent surgical supply runs.",
       "route": "/services/hospital-or-and-sterile-processing/"
+    },
+    {
+      "name": "STAT and after-hours runs",
+      "line": "Urgent medical deliveries day or night, including holidays.",
+      "route": "/services/stat-and-after-hours/"
     },
     {
       "name": "Pharmacy delivery",
@@ -42,5 +47,44 @@
   "coverageHeading": "All five counties",
   "closing": {
     "heading": "Call (928) 533-3585. A real person answers."
-  }
+  },
+  "body": {
+    "heading": "Kingman and Mohave County",
+    "paragraphs": [
+      "Premier Courier carries medical and business deliveries to and from Kingman and across Mohave County, connecting it with Prescott and the rest of Central and Northern Arizona.",
+      "Hospitals, labs, pharmacies, physician and dental offices, law firms, and accountant offices use us for specimens, blood products, surgical trays, time-sensitive medications, and confidential documents. Scheduled routes run without reminders, and urgent runs go out at any hour.",
+      "Business doesn't stop at 5 p.m., on weekends, or on holidays. Neither do we."
+    ]
+  },
+  "faq": {
+    "heading": "Questions about courier service in Kingman",
+    "items": [
+      {
+        "q": "Do you run in Kingman after hours and on holidays?",
+        "a": "Yes. Premier Courier runs 24 hours a day, 7 days a week, including holidays, across Mohave County. Call (928) 533-3585 at any hour and a real person answers."
+      },
+      {
+        "q": "What can you carry in Kingman?",
+        "a": "Specimens, blood products, platelets, surgical trays, sterilized instruments, pharmaceuticals, dental impressions and lab work, records and supplies, and legal and financial documents."
+      },
+      {
+        "q": "Which towns are included?",
+        "a": "Kingman, in Mohave County. We also serve Yavapai, Coconino, Maricopa, and Pima counties."
+      },
+      {
+        "q": "How do I set up a regular route?",
+        "a": "Call (928) 533-3585 or request a quote online and ask for a scheduled route. Scheduled routes run without reminders."
+      },
+      {
+        "q": "How are medical items handled?",
+        "a": "Every item gets HIPAA-compliant handling from friendly, meticulous drivers your staff will know by name. We treat every item with the utmost care, no matter its value."
+      }
+    ]
+  },
+  "breadcrumb": [
+    {
+      "name": "Kingman",
+      "route": "/areas/kingman/"
+    }
+  ]
 }

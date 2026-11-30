@@ -2,7 +2,7 @@
   "route": "/about/",
   "template": "about",
   "status": "proposed",
-  "title": "About",
+  "title": "About Us: Prescott, AZ Courier Since 1999",
   "description": "Founded by Travis Womack and owned and operated by Alanna Hanigan since 2014. Meet the owner and the drivers behind Premier Courier.",
   "eyebrow": "About",
   "heading": "Serving Central and Northern Arizona since 1999. Owned and operated by Alanna since 2014.",
@@ -56,5 +56,11 @@
   },
   "closing": {
     "heading": "One phone number. A real person answers, any hour."
-  }
+  },
+  "breadcrumb": [
+    {
+      "name": "About",
+      "route": "/about/"
+    }
+  ]
 }

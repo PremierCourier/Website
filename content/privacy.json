@@ -31,5 +31,11 @@
   "contact": {
     "heading": "Questions",
     "body": "Ask us anything about your information:"
-  }
+  },
+  "breadcrumb": [
+    {
+      "name": "Privacy",
+      "route": "/privacy/"
+    }
+  ]
 }

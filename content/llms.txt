@@ -13,7 +13,11 @@ Contact: (928) 533-3585, alanna@premiercourieraz.com. Mailing address: P.O. Box 
 - [Home](https://www.premiercourieraz.com/): Services, who we serve, service area, and customer testimonials
 - [About Us](https://www.premiercourieraz.com/about/): Company history, the owner, and the drivers
 - [Request a Quote](https://www.premiercourieraz.com/quote/): Quote request form
-- [Contact](https://www.premiercourieraz.com/contact/): Phone, email, and hours
+- [Contact](https://www.premiercourieraz.com/contact/): Phone, email, hours, and service area
+- [Services](https://www.premiercourieraz.com/services/): All medical and business courier services
+- [STAT and after-hours](https://www.premiercourieraz.com/services/stat-and-after-hours/): Urgent medical deliveries at any hour
+- [Airport retrievals](https://www.premiercourieraz.com/services/airport-retrievals/): Airport pickup and drop-off
+- Service areas: [Prescott](https://www.premiercourieraz.com/areas/prescott/), [Prescott Valley and Chino Valley](https://www.premiercourieraz.com/areas/prescott-valley/), [Sedona, Cottonwood, and Jerome](https://www.premiercourieraz.com/areas/verde-valley/), [Flagstaff](https://www.premiercourieraz.com/areas/flagstaff/), [Phoenix](https://www.premiercourieraz.com/areas/phoenix/), [Tucson](https://www.premiercourieraz.com/areas/tucson/), [Kingman](https://www.premiercourieraz.com/areas/kingman/)
 
 ## Services
 
@@ -22,6 +26,7 @@ Contact: (928) 533-3585, alanna@premiercourieraz.com. Mailing address: P.O. Box 
 - Pharmacy and pharmaceutical delivery: prompt, discreet delivery of time-sensitive medications
 - Physician, dental, and clinic deliveries: specimens, records, supplies, impressions, and lab work
 - Legal and financial document delivery: same-day, confidential
+- STAT and after-hours medical runs, 24/7 including holidays
 - Airport retrievals and special requests
 
 ## Facts

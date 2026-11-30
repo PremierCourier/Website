@@ -99,7 +99,7 @@ export async function audit() {
       const content = await readFile(file, 'utf8');
       const clean = stripAllowlisted(content);
       for (const term of anywhere) if (wordRe(term).test(clean)) fail(r, `forbidden "${term}"`);
-      if (ext === '.html') pages.set(r, content);
+      if (ext === '.html' && !/<body data-redirect>/.test(content)) pages.set(r, content);
     }
 
     if (IMAGE_EXT.has(ext)) {
@@ -170,7 +170,8 @@ export async function audit() {
     if (!desc) fail(r, 'missing meta description');
     else if (descriptions.has(desc)) fail(r, `duplicate meta description (also ${descriptions.get(desc)})`);
     else descriptions.set(desc, r);
-    if (!/<link rel="canonical" href="https:\/\/[^"]+"/.test(html)) fail(r, 'missing canonical');
+    if (r !== "404.html" && !/<link rel="canonical" href="https:\/\/[^"]+"/.test(html)) fail(r, "missing canonical");
+    if (r === "404.html" && /rel="canonical"/.test(html)) fail(r, "404 must not carry a canonical");
 
     const noindex = /<meta name="robots" content="noindex/.test(html);
     if (info.target === 'preview' && !noindex) fail(r, 'preview page is indexable');
@@ -182,7 +183,12 @@ export async function audit() {
     for (const [, json] of ld) {
       let s;
       try {
-        s = JSON.parse(json);
+        const doc = JSON.parse(json);
+        s = (doc['@graph'] ?? [doc]).find((n) => n['@type'] === 'LocalBusiness') ?? {};
+        for (const n of doc['@graph'] ?? []) {
+          if (n['@type'] === 'Service' && n.provider?.['@id'] !== s['@id']) fail(r, 'JSON-LD Service provider must reference the LocalBusiness @id');
+          if (n['@type'] === 'BreadcrumbList' && !n.itemListElement?.length) fail(r, 'JSON-LD BreadcrumbList is empty');
+        }
       } catch {
         fail(r, 'JSON-LD does not parse');
         continue;

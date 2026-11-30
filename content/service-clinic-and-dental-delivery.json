@@ -2,10 +2,10 @@
   "route": "/services/clinic-and-dental-delivery/",
   "template": "service",
   "status": "proposed",
-  "title": "Clinic and Dental Delivery",
+  "title": "Clinic & Dental Courier in Arizona",
   "description": "Specimens, records, supplies, impressions, and lab work picked up and delivered on your office’s schedule. Call (928) 533-3585.",
   "eyebrow": "Services",
-  "heading": "Physician, dental, and clinic deliveries",
+  "heading": "Physician, dental, and clinic courier",
   "lead": "Specimens, records, supplies, impressions, and lab work, with one reliable courier on your office’s schedule.",
   "carry": {
     "heading": "What we carry",
@@ -34,5 +34,47 @@
   "areaHeading": "Where we run",
   "closing": {
     "heading": "One phone number. A real person answers, any hour."
-  }
+  },
+  "body": {
+    "heading": "On your office’s schedule",
+    "paragraphs": [
+      "Physician offices and dentists use Premier Courier for specimens, records, supplies, dental impressions, and lab work, picked up and delivered on your office’s schedule.",
+      "Scheduled routes run without reminders, and every item gets HIPAA-compliant handling from drivers your staff will know by name."
+    ]
+  },
+  "faq": {
+    "heading": "Questions about physician, dental, and clinic courier",
+    "items": [
+      {
+        "q": "Do you carry dental impressions and lab work?",
+        "a": "Yes. We pick up and deliver impressions, lab work, and supplies for dental offices."
+      },
+      {
+        "q": "Can you pick up from our office every day?",
+        "a": "Yes. Call (928) 533-3585 or request a quote and ask for a scheduled route."
+      },
+      {
+        "q": "What hours do you run?",
+        "a": "24 hours a day, 7 days a week, including holidays. Call (928) 533-3585 at any hour and a real person answers."
+      },
+      {
+        "q": "Where do you deliver?",
+        "a": "Across Central and Northern Arizona: Yavapai, Coconino, Maricopa, Pima, and Mohave counties, including Prescott, Prescott Valley, Chino Valley, Sedona, Cottonwood, Jerome, Flagstaff, Phoenix, Mesa, Tempe, Scottsdale, Tucson, and Kingman."
+      }
+    ]
+  },
+  "serviceSchema": {
+    "name": "Physician, dental, and clinic courier",
+    "serviceType": "Clinic and dental courier"
+  },
+  "breadcrumb": [
+    {
+      "name": "Services",
+      "route": "/services/"
+    },
+    {
+      "name": "Physician, dental, and clinic courier",
+      "route": "/services/clinic-and-dental-delivery/"
+    }
+  ]
 }

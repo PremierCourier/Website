@@ -533,13 +533,35 @@
   font-weight: 700;
 }
 
-.prose h2 {
+.prose h2:not(.section__heading) {
   margin-top: 40px;
   font-size: var(--pc-text-h3);
 }
 
 .prose p {
   font-size: var(--pc-text-lead);
+}
+
+.prose > h2:first-child {
+  margin-top: 0;
+}
+
+.faq {
+  margin: 0;
+}
+
+.faq dt {
+  margin-top: 28px;
+  font-size: var(--pc-text-lead);
+  font-weight: 700;
+}
+
+.faq dt:first-child {
+  margin-top: 0;
+}
+
+.faq dd {
+  margin: 8px 0 0;
 }
 
 /* ---------- Quote form ---------- */

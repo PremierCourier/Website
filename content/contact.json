@@ -2,7 +2,7 @@
   "route": "/contact/",
   "template": "contact",
   "status": "proposed",
-  "title": "Contact",
+  "title": "Contact Us, Any Hour",
   "description": "Call (928) 533-3585, any hour, including holidays. A real person answers. Email alanna@premiercourieraz.com.",
   "heading": "Call (928) 533-3585. A real person answers.",
   "lead": "Any hour, including holidays. There is no answering service.",
@@ -11,5 +11,12 @@
     "email": "Email",
     "hours": "Hours",
     "mail": "Mailing address"
-  }
+  },
+  "breadcrumb": [
+    {
+      "name": "Contact",
+      "route": "/contact/"
+    }
+  ],
+  "coverageHeading": "Where we run: five Arizona counties"
 }

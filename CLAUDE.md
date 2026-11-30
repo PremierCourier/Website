@@ -77,7 +77,9 @@ docs/             brand-guide-internal.md, content-rules.md, dns-cutover.md, rev
 | `/services/pharmacy-delivery/` | service | Time-sensitive medications, discreet delivery |
 | `/services/clinic-and-dental-delivery/` | service | Specimens, records, supplies, impressions, lab work |
 | `/services/legal-and-financial-documents/` | service | Same-day, confidential (signature on delivery pending Alanna's confirmation) |
-| `/areas/prescott/` `/areas/flagstaff/` `/areas/phoenix/` `/areas/tucson/` `/areas/kingman/` | area | County + towns served, same service list, local CTA |
+| `/services/stat-and-after-hours/` | service | Urgent medical runs at any hour, including holidays |
+| `/services/airport-retrievals/` | service | Airport pickup and drop-off (home grid card links here) |
+| `/areas/prescott/` `/areas/prescott-valley/` `/areas/verde-valley/` `/areas/flagstaff/` `/areas/phoenix/` `/areas/tucson/` `/areas/kingman/` | area | Local intro, towns served, service list, coverage, FAQ, local CTA |
 | `/how-we-handle-it/` | page | HIPAA-compliant handling, every item treated with care, a real person answers 24/7. Chain of custody, signature on delivery, and temperature-appropriate transport wait for Alanna's confirmation (see content-rules.md) |
 | `/about/` | about | Origin story (approved text only), Alanna in first person, drivers |
 | `/quote/` | quote | Short form: pickup, drop-off, what, when, name, phone. Posts to Function |
@@ -146,7 +148,10 @@ Reference feel: superpower.com (Daybreak Studio) — white canvas, one type fami
 
 - Fields: pickup address, drop-off address, what is being sent (select: specimens / trays or instruments / pharmaceuticals / documents / other), when (select: now / today / scheduled + date), name, phone, optional email. Nothing else.
 - Client-side: required-field checks only. Honeypot field. No CAPTCHA. Under the addresses: "Please don't include patient names or health information." Choosing "Now" shows a call-us-first prompt; "Scheduled" explains recurring routes. The page sends how long it was open (`elapsed`) with the request.
-- `/quote/?when=scheduled` pre-selects "scheduled" (target of the "Set Up a Scheduled Route" CTA). Airport retrievals is a home-grid item only, with no service page.
+- `/quote/?when=scheduled` pre-selects "scheduled" (target of the "Set Up a Scheduled Route" CTA).
+- SEO (2026-11-30): titles are `<keyword + place> | Premier Courier`; area and service pages carry `body` and `faq` blocks built only from Approved Facts; JSON-LD is one `@graph` per page (LocalBusiness + BreadcrumbList + Service on service pages); `og.png` (1200×630) is generated from the logo; 404 has no canonical.
+- Retired Squarespace URLs are listed in `shared.json` → `redirects` and built as noindex meta-refresh stubs (GitHub Pages cannot send 301s). The build refuses a redirect that shadows a live route or points at a missing one.
+- `shared.json` → `schema.sameAs` is empty until the Google Business Profile, Yelp, and LinkedIn URLs are confirmed; the build omits the field while it is empty.
 - Posts JSON to the Function URL from `content/shared.json`. Function sends email + SMS, returns 200; page shows "We'll call you shortly" with the phone number. On failure, show the phone number — the form is never the only path.
 - Function code, Twilio, and mail credentials live in `functions/quote/` and Azure settings. This site never holds secrets.
 - Abuse guards (Alanna is on call): allowed Origin required; honeypot or submit under 3 s → answered as success, nothing sent; plain form posts → email only; SMS capped per day (`SMS_DAILY_CAP`, default 20), email continues. SMS needs Twilio A2P 10DLC registration (or toll-free verification) before launch.

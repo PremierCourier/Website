@@ -82,3 +82,13 @@ Built only from approved facts and phrases; each line still needs Alanna's OK.
 ## 7. Area pages
 
 - [ ] The five area pages are nearly identical today. **One true, non-identifying local line per area** would make each worth visiting (and help local search) — for example, the kind of runs made there or how often. No client, facility, or department names.
+
+## Added 2026-11-30 (search visibility)
+
+- [ ] **Two new service pages**: STAT and after-hours runs, and Airport pickup and drop-off. Both use only wording already approved for the site.
+- [ ] **Two new area pages**: Prescott Valley and Chino Valley; Sedona, Cottonwood, and Jerome.
+- [ ] **Longer area and service pages**: each now has a short introduction and a few common questions with answers, written from the approved facts (hours, counties, what we carry, HIPAA-compliant handling, a real person answers).
+- [ ] **Page titles** in browser tabs and Google now end in "| Premier Courier" and lead with what the page is about (for example "Medical & Business Courier in Flagstaff, AZ").
+- [ ] **Local details we could add**: anything true about specific runs (typical areas, how far you go from Prescott, which airports you serve) would make the area and airport pages stronger. Nothing like this is on the site until you confirm it.
+- [ ] **Profile links**: please send the links to your Google Business Profile, Yelp page, and LinkedIn page so search engines can connect them to the site.
+

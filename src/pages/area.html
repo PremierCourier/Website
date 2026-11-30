@@ -10,6 +10,14 @@
   </div>
 </section>
 
+{{#if page.body}}<section class="section section--tight" aria-labelledby="about-area-heading">
+  <div class="container container--reading prose reveal">
+    <h2 class="section__heading" id="about-area-heading">{{ page.body.heading }}</h2>
+    {{#each page.body.paragraphs}}<p>{{ this }}</p>
+    {{/each}}
+  </div>
+</section>
+{{/if}}
 <section class="section section--tight" aria-labelledby="towns-heading">
   <div class="container">
     <div class="split">
@@ -40,5 +48,17 @@
     {{> area-list }}
   </div>
 </section>
+
+{{#if page.faq}}<section class="section section--alt" aria-labelledby="faq-heading">
+  <div class="container container--reading reveal">
+    <h2 class="section__heading" id="faq-heading">{{ page.faq.heading }}</h2>
+    <dl class="faq">
+      {{#each page.faq.items}}<dt>{{ q }}</dt>
+      <dd>{{ a }}</dd>
+      {{/each}}
+    </dl>
+  </div>
+</section>
+{{/if}}
 
 {{> cta-bar page.closing }}

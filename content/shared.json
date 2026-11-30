@@ -3,7 +3,7 @@
     "url": "https://www.premiercourieraz.com",
     "name": "Premier Courier",
     "legalName": "Premier Courier Services, LLC",
-    "titleSuffix": "| Premier Courier Services, Prescott AZ",
+    "titleSuffix": "| Premier Courier",
     "brandLine": "Arizona's Trusted Courier. On Time, Every Time."
   },
   "phone": {
@@ -67,6 +67,10 @@
         "route": "/services/hospital-or-and-sterile-processing/"
       },
       {
+        "label": "STAT & After-Hours",
+        "route": "/services/stat-and-after-hours/"
+      },
+      {
         "label": "Pharmacy Delivery",
         "route": "/services/pharmacy-delivery/"
       },
@@ -77,12 +81,24 @@
       {
         "label": "Legal & Financial Documents",
         "route": "/services/legal-and-financial-documents/"
+      },
+      {
+        "label": "Airport Retrievals",
+        "route": "/services/airport-retrievals/"
       }
     ],
     "areas": [
       {
         "label": "Prescott",
         "route": "/areas/prescott/"
+      },
+      {
+        "label": "Prescott Valley & Chino Valley",
+        "route": "/areas/prescott-valley/"
+      },
+      {
+        "label": "Sedona, Cottonwood & Jerome",
+        "route": "/areas/verde-valley/"
       },
       {
         "label": "Flagstaff",
@@ -232,7 +248,8 @@
       "@type": "Person",
       "name": "Alanna Hanigan",
       "jobTitle": "Owner and Manager"
-    }
+    },
+    "sameAs": []
   },
   "handleBlock": {
     "heading": "Handled right, the first time.",
@@ -255,5 +272,39 @@
       }
     ],
     "linkLabel": "How we handle it"
-  }
+  },
+  "redirects": [
+    {
+      "from": "/home/",
+      "to": "/"
+    },
+    {
+      "from": "/welcome/",
+      "to": "/"
+    },
+    {
+      "from": "/join/",
+      "to": "/"
+    },
+    {
+      "from": "/classes/",
+      "to": "/"
+    },
+    {
+      "from": "/beginners-guide/",
+      "to": "/"
+    },
+    {
+      "from": "/quote/category/success+story/",
+      "to": "/quote/"
+    },
+    {
+      "from": "/quote/category/press/",
+      "to": "/quote/"
+    },
+    {
+      "from": "/quote/category/tips/",
+      "to": "/quote/"
+    }
+  ]
 }

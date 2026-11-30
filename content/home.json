@@ -5,7 +5,7 @@
   "scripts": [
     "hero.js"
   ],
-  "title": "Medical and Business Courier",
+  "title": "Medical Courier, Central & Northern Arizona",
   "description": "Arizona's trusted medical and business courier. On time, every time, 24/7, including holidays, and a real person answers the phone.",
   "hero": {
     "eyebrow": "Medical and business courier · Prescott, Arizona",
@@ -32,7 +32,7 @@
       {
         "name": "Emergency Rooms",
         "line": "24/7 availability for critical deliveries when every minute matters.",
-        "route": "/services/hospital-or-and-sterile-processing/"
+        "route": "/services/stat-and-after-hours/"
       },
       {
         "name": "Operating Rooms",
@@ -72,7 +72,7 @@
       {
         "name": "Airport Retrievals",
         "line": "Pickup and drop-off at the airport, on your timeline.",
-        "route": "/quote/"
+        "route": "/services/airport-retrievals/"
       },
       {
         "name": "And More",

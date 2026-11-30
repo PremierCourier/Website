@@ -2,10 +2,10 @@
   "route": "/services/specimen-and-lab-transport/",
   "template": "service",
   "status": "proposed",
-  "title": "Specimen and Lab Transport",
+  "title": "Specimen & Lab Courier in Arizona",
   "description": "Specimens, blood products, and platelets picked up on the lab’s schedule and delivered on time, 24 hours a day, including holidays. Call (928) 533-3585.",
   "eyebrow": "Services",
-  "heading": "Specimen and lab transport",
+  "heading": "Specimen and lab courier",
   "lead": "Specimens picked up on the lab’s schedule and delivered on time, 24 hours a day, including holidays.",
   "carry": {
     "heading": "What we carry",
@@ -33,5 +33,47 @@
   "areaHeading": "Where we run",
   "closing": {
     "heading": "Scheduled routes that run without reminders."
-  }
+  },
+  "body": {
+    "heading": "Specimens on the lab’s schedule",
+    "paragraphs": [
+      "Labs and hospitals across Central and Northern Arizona use Premier Courier to move specimens, blood products, and platelets. Scheduled lab pickups run without reminders, and urgent ones go out at any hour, including holidays.",
+      "Every item gets HIPAA-compliant handling from friendly, meticulous drivers your staff will know by name."
+    ]
+  },
+  "faq": {
+    "heading": "Questions about specimen and lab courier",
+    "items": [
+      {
+        "q": "Can you run scheduled lab pickups?",
+        "a": "Yes. Call (928) 533-3585 or request a quote and ask for a scheduled route. Scheduled routes run without reminders."
+      },
+      {
+        "q": "Do you carry blood products and platelets?",
+        "a": "Yes. We carry specimens, blood products, and platelets for hospitals and labs."
+      },
+      {
+        "q": "What hours do you run?",
+        "a": "24 hours a day, 7 days a week, including holidays. Call (928) 533-3585 at any hour and a real person answers."
+      },
+      {
+        "q": "Where do you deliver?",
+        "a": "Across Central and Northern Arizona: Yavapai, Coconino, Maricopa, Pima, and Mohave counties, including Prescott, Prescott Valley, Chino Valley, Sedona, Cottonwood, Jerome, Flagstaff, Phoenix, Mesa, Tempe, Scottsdale, Tucson, and Kingman."
+      }
+    ]
+  },
+  "serviceSchema": {
+    "name": "Specimen and lab courier",
+    "serviceType": "Medical specimen courier"
+  },
+  "breadcrumb": [
+    {
+      "name": "Services",
+      "route": "/services/"
+    },
+    {
+      "name": "Specimen and lab courier",
+      "route": "/services/specimen-and-lab-transport/"
+    }
+  ]
 }

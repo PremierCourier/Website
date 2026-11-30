@@ -8,7 +8,7 @@ The only source of facts, claims, and verbatim copy for this site. `npm run audi
 |---|---|
 | Legal name: Premier Courier Services, LLC | Footer, schema `legalName`, legal/terms text |
 | Everyday name: Premier Courier | Running copy |
-| Directory / page-title form: Premier Courier Services, Prescott AZ | `<title>` suffix, schema `name` |
+| Directory form: Premier Courier Services, Prescott AZ | Directory listings and citations. Page titles use the short suffix `\| Premier Courier` (changed 2026-11-30 for SEO: the long suffix crowded out the page keyword) |
 | Founded 1999 (confirmed 2026-09-23 by the project lead) | Home and About headline ("since 1999"), elevator pitch, schema `foundingDate` "1999" |
 | Owner and manager: Alanna Hanigan, since 2014 | About page, schema `founder` is NOT Alanna — see below |
 | Founder: Travis Womack. Built the founding hospital relationship in the early 2000s; grew the company across Central and Northern Arizona; passed away in 2014 | About page only, as the approved origin text |
@@ -223,4 +223,4 @@ Order on the site: medical audiences first (Hospitals, Labs, Emergency Rooms, Op
 }
 ```
 
-`foundingDate` is "1999" (the audit requires exactly that). No `streetAddress`. No `aggregateRating` — the four testimonials are not a rating source.
+Each page emits this node inside one `@graph` block, followed by a `BreadcrumbList` (every page except home and 404) and, on service pages, a `Service` node whose `provider` references `#business`. `sameAs` lists the business's own profiles (Google Business Profile, Yelp, LinkedIn) and is omitted while empty. `foundingDate` is "1999" (the audit requires exactly that). No `streetAddress`. No `aggregateRating` — the four testimonials are not a rating source.

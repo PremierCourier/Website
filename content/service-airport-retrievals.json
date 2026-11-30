@@ -1,0 +1,76 @@
+{
+  "route": "/services/airport-retrievals/",
+  "template": "service",
+  "status": "proposed",
+  "title": "Airport Pickup & Drop-Off Courier",
+  "description": "Airport pickup and drop-off courier for Central and Northern Arizona, on your timeline, 24/7 including holidays. Call (928) 533-3585.",
+  "eyebrow": "Services",
+  "heading": "Airport pickup and drop-off courier",
+  "lead": "Pickup and drop-off at the airport, on your timeline.",
+  "body": {
+    "heading": "On your timeline",
+    "paragraphs": [
+      "Premier Courier picks up from and drops off at the airport for businesses across Central and Northern Arizona. If it needs to get there fast and handled right, we'll make it happen.",
+      "We run 24 hours a day, including holidays, and every item gets the same care as our medical runs."
+    ]
+  },
+  "carry": {
+    "heading": "What we handle",
+    "items": [
+      "Airport pickups",
+      "Airport drop-offs",
+      "Special requests"
+    ]
+  },
+  "outcome": "We treat every item with the utmost care, no matter its value.",
+  "serve": {
+    "heading": "Who we work with",
+    "items": [
+      {
+        "name": "Airport Retrievals",
+        "line": "Pickup and drop-off at the airport, on your timeline.",
+        "route": "/quote/"
+      },
+      {
+        "name": "And More",
+        "line": "If it needs to get there fast and handled right, we'll make it happen.",
+        "route": "/quote/"
+      }
+    ]
+  },
+  "areaHeading": "Where we run",
+  "closing": {
+    "heading": "Call (928) 533-3585. A real person answers."
+  },
+  "serviceSchema": {
+    "name": "Airport pickup and drop-off courier",
+    "serviceType": "Airport courier"
+  },
+  "breadcrumb": [
+    {
+      "name": "Services",
+      "route": "/services/"
+    },
+    {
+      "name": "Airport retrievals",
+      "route": "/services/airport-retrievals/"
+    }
+  ],
+  "faq": {
+    "heading": "Questions about airport pickup and drop-off courier",
+    "items": [
+      {
+        "q": "How do I book an airport run?",
+        "a": "Call (928) 533-3585 with the pickup and drop-off points, or request a quote online."
+      },
+      {
+        "q": "What hours do you run?",
+        "a": "24 hours a day, 7 days a week, including holidays. Call (928) 533-3585 at any hour and a real person answers."
+      },
+      {
+        "q": "Where do you deliver?",
+        "a": "Across Central and Northern Arizona: Yavapai, Coconino, Maricopa, Pima, and Mohave counties, including Prescott, Prescott Valley, Chino Valley, Sedona, Cottonwood, Jerome, Flagstaff, Phoenix, Mesa, Tempe, Scottsdale, Tucson, and Kingman."
+      }
+    ]
+  }
+}

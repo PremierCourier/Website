@@ -2,10 +2,10 @@
   "route": "/services/hospital-or-and-sterile-processing/",
   "template": "service",
   "status": "proposed",
-  "title": "Hospital, OR and Sterile Processing Runs",
+  "title": "Hospital, OR & Sterile Processing Courier",
   "description": "Surgical trays, sterilized instruments, and urgent surgical supply runs, day or night, including holidays. Call (928) 533-3585.",
   "eyebrow": "Services",
-  "heading": "Hospital, OR, and sterile processing runs",
+  "heading": "Hospital, OR, and sterile processing courier",
   "lead": "Surgical trays and sterilized instruments moved with proper handling protocols, and urgent surgical supply runs available day or night, including holidays.",
   "carry": {
     "heading": "What we carry",
@@ -41,5 +41,47 @@
   "areaHeading": "Where we run",
   "closing": {
     "heading": "Scheduled routes that run without reminders."
-  }
+  },
+  "body": {
+    "heading": "When the OR is waiting",
+    "paragraphs": [
+      "Operating rooms and sterile processing departments use Premier Courier for surgical trays, sterilized instruments, and urgent surgical supply runs. Emergency rooms call us when every minute matters.",
+      "We run day or night, including holidays, and every tray gets HIPAA-compliant handling and the utmost care."
+    ]
+  },
+  "faq": {
+    "heading": "Questions about hospital, OR, and sterile processing courier",
+    "items": [
+      {
+        "q": "Can you do an urgent surgical supply run at night?",
+        "a": "Yes. Urgent surgical supply runs are available day or night, including holidays. Call (928) 533-3585."
+      },
+      {
+        "q": "Do you carry sterilized instruments and trays?",
+        "a": "Yes. We carry surgical trays and sterilized instruments for operating rooms and sterile processing departments."
+      },
+      {
+        "q": "What hours do you run?",
+        "a": "24 hours a day, 7 days a week, including holidays. Call (928) 533-3585 at any hour and a real person answers."
+      },
+      {
+        "q": "Where do you deliver?",
+        "a": "Across Central and Northern Arizona: Yavapai, Coconino, Maricopa, Pima, and Mohave counties, including Prescott, Prescott Valley, Chino Valley, Sedona, Cottonwood, Jerome, Flagstaff, Phoenix, Mesa, Tempe, Scottsdale, Tucson, and Kingman."
+      }
+    ]
+  },
+  "serviceSchema": {
+    "name": "Hospital, OR, and sterile processing courier",
+    "serviceType": "Surgical tray and sterile instrument courier"
+  },
+  "breadcrumb": [
+    {
+      "name": "Services",
+      "route": "/services/"
+    },
+    {
+      "name": "Hospital, OR, and sterile processing courier",
+      "route": "/services/hospital-or-and-sterile-processing/"
+    }
+  ]
 }

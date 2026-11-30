@@ -2,10 +2,10 @@
   "route": "/areas/flagstaff/",
   "template": "area",
   "status": "proposed",
-  "title": "Courier in Flagstaff, AZ",
-  "description": "Medical and business courier serving Flagstaff and Coconino County 24/7, including holidays. Call (928) 533-3585.",
+  "title": "Medical & Business Courier in Flagstaff, AZ",
+  "description": "Flagstaff medical and business courier serving Coconino County 24/7, including holidays. Specimens, trays, medications, documents. Call (928) 533-3585.",
   "eyebrow": "Service area",
-  "heading": "Flagstaff and Coconino County.",
+  "heading": "Medical and business courier in Flagstaff and Coconino County.",
   "lead": "Medical and business deliveries to and from Flagstaff, 24 hours a day, including holidays.",
   "county": "Coconino County",
   "towns": [
@@ -22,6 +22,11 @@
       "name": "Hospital, OR, and sterile processing",
       "line": "Surgical trays, sterilized instruments, and urgent surgical supply runs.",
       "route": "/services/hospital-or-and-sterile-processing/"
+    },
+    {
+      "name": "STAT and after-hours runs",
+      "line": "Urgent medical deliveries day or night, including holidays.",
+      "route": "/services/stat-and-after-hours/"
     },
     {
       "name": "Pharmacy delivery",
@@ -42,5 +47,44 @@
   "coverageHeading": "All five counties",
   "closing": {
     "heading": "Call (928) 533-3585. A real person answers."
-  }
+  },
+  "body": {
+    "heading": "Between Flagstaff and the rest of Northern Arizona",
+    "paragraphs": [
+      "Premier Courier carries medical and business deliveries to and from Flagstaff and across Coconino County, connecting it with Prescott, the Verde Valley, and the rest of Central and Northern Arizona.",
+      "Labs and hospitals use us for specimens, blood products, and platelets on the lab’s schedule. Operating rooms and sterile processing departments call us for surgical trays and sterilized instruments, day or night. Pharmacies send time-sensitive medications, and law firms and accountant offices send filings and confidential documents the same day.",
+      "We run 24 hours a day, including holidays, and when you call, a real person answers."
+    ]
+  },
+  "faq": {
+    "heading": "Questions about courier service in Flagstaff",
+    "items": [
+      {
+        "q": "Do you run in Flagstaff after hours and on holidays?",
+        "a": "Yes. Premier Courier runs 24 hours a day, 7 days a week, including holidays, across Coconino County. Call (928) 533-3585 at any hour and a real person answers."
+      },
+      {
+        "q": "What can you carry in Flagstaff?",
+        "a": "Specimens, blood products, platelets, surgical trays, sterilized instruments, pharmaceuticals, dental impressions and lab work, records and supplies, and legal and financial documents."
+      },
+      {
+        "q": "Which towns are included?",
+        "a": "Flagstaff, in Coconino County. We also serve Yavapai, Maricopa, Pima, and Mohave counties."
+      },
+      {
+        "q": "How do I set up a regular route?",
+        "a": "Call (928) 533-3585 or request a quote online and ask for a scheduled route. Scheduled routes run without reminders."
+      },
+      {
+        "q": "How are medical items handled?",
+        "a": "Every item gets HIPAA-compliant handling from friendly, meticulous drivers your staff will know by name. We treat every item with the utmost care, no matter its value."
+      }
+    ]
+  },
+  "breadcrumb": [
+    {
+      "name": "Flagstaff",
+      "route": "/areas/flagstaff/"
+    }
+  ]
 }

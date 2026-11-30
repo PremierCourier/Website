@@ -1,0 +1,88 @@
+{
+  "route": "/services/stat-and-after-hours/",
+  "template": "service",
+  "status": "proposed",
+  "title": "STAT & After-Hours Medical Courier",
+  "description": "STAT and after-hours medical courier for Central and Northern Arizona, 24/7 including holidays. A real person answers. Call (928) 533-3585.",
+  "eyebrow": "Services",
+  "heading": "STAT and after-hours medical courier",
+  "lead": "Urgent medical deliveries at any hour, including holidays. When you call, a real person answers.",
+  "body": {
+    "heading": "Any hour, including holidays",
+    "paragraphs": [
+      "Business doesn't stop at 5 p.m., on weekends, or on holidays. Neither do we. Emergency rooms, operating rooms, labs, hospitals, and pharmacies call Premier Courier when a specimen, a tray, or a medication can’t wait for morning.",
+      "There is no answering service. Call at any hour and a real person answers. Every item gets HIPAA-compliant handling and the utmost care, no matter its value."
+    ]
+  },
+  "carry": {
+    "heading": "What we carry",
+    "items": [
+      "Specimens",
+      "Blood products and platelets",
+      "Surgical trays and sterilized instruments",
+      "Urgent surgical supplies",
+      "Time-sensitive medications"
+    ]
+  },
+  "outcome": "24/7 availability for critical deliveries when every minute matters.",
+  "serve": {
+    "heading": "Who calls us",
+    "items": [
+      {
+        "name": "Emergency Rooms",
+        "line": "24/7 availability for critical deliveries when every minute matters.",
+        "route": "/services/hospital-or-and-sterile-processing/"
+      },
+      {
+        "name": "Operating Rooms",
+        "line": "Urgent surgical supply runs available day or night, including holidays.",
+        "route": "/services/hospital-or-and-sterile-processing/"
+      },
+      {
+        "name": "Labs",
+        "line": "Time-sensitive specimen pickups handled with precision so your results never wait on logistics.",
+        "route": "/services/specimen-and-lab-transport/"
+      },
+      {
+        "name": "Pharmacies",
+        "line": "Prompt, discreet delivery of time-sensitive medications and pharmaceuticals.",
+        "route": "/services/pharmacy-delivery/"
+      }
+    ]
+  },
+  "areaHeading": "Where we run",
+  "closing": {
+    "heading": "Call (928) 533-3585. A real person answers."
+  },
+  "serviceSchema": {
+    "name": "STAT and after-hours medical courier",
+    "serviceType": "STAT medical courier"
+  },
+  "breadcrumb": [
+    {
+      "name": "Services",
+      "route": "/services/"
+    },
+    {
+      "name": "STAT and after-hours",
+      "route": "/services/stat-and-after-hours/"
+    }
+  ],
+  "faq": {
+    "heading": "Questions about stat and after-hours medical courier",
+    "items": [
+      {
+        "q": "Will someone answer at 2 a.m.?",
+        "a": "Yes. Call (928) 533-3585 at any hour and a real person answers. There is no answering service."
+      },
+      {
+        "q": "What hours do you run?",
+        "a": "24 hours a day, 7 days a week, including holidays. Call (928) 533-3585 at any hour and a real person answers."
+      },
+      {
+        "q": "Where do you deliver?",
+        "a": "Across Central and Northern Arizona: Yavapai, Coconino, Maricopa, Pima, and Mohave counties, including Prescott, Prescott Valley, Chino Valley, Sedona, Cottonwood, Jerome, Flagstaff, Phoenix, Mesa, Tempe, Scottsdale, Tucson, and Kingman."
+      }
+    ]
+  }
+}

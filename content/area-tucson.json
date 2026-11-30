@@ -2,10 +2,10 @@
   "route": "/areas/tucson/",
   "template": "area",
   "status": "proposed",
-  "title": "Courier in Tucson, AZ",
-  "description": "Medical and business courier serving Tucson and Pima County 24/7, including holidays. Call (928) 533-3585.",
+  "title": "Medical & Business Courier in Tucson, AZ",
+  "description": "Medical and business courier to and from Tucson and Pima County, 24/7 including holidays. Specimens, trays, medications, documents. Call (928) 533-3585.",
   "eyebrow": "Service area",
-  "heading": "Tucson and Pima County.",
+  "heading": "Medical and business courier for Tucson and Pima County.",
   "lead": "Medical and business deliveries to and from Tucson, handled with the same care as every Premier Courier run.",
   "county": "Pima County",
   "towns": [
@@ -22,6 +22,11 @@
       "name": "Hospital, OR, and sterile processing",
       "line": "Surgical trays, sterilized instruments, and urgent surgical supply runs.",
       "route": "/services/hospital-or-and-sterile-processing/"
+    },
+    {
+      "name": "STAT and after-hours runs",
+      "line": "Urgent medical deliveries day or night, including holidays.",
+      "route": "/services/stat-and-after-hours/"
     },
     {
       "name": "Pharmacy delivery",
@@ -42,5 +47,44 @@
   "coverageHeading": "All five counties",
   "closing": {
     "heading": "Call (928) 533-3585. A real person answers."
-  }
+  },
+  "body": {
+    "heading": "Long runs, same care",
+    "paragraphs": [
+      "Premier Courier carries medical and business deliveries to and from Tucson and Pima County. A run to Tucson gets the same care as every other Premier Courier run: meticulous drivers and HIPAA-compliant handling of every item.",
+      "We carry specimens, blood products, platelets, surgical trays, sterilized instruments, pharmaceuticals, and legal and financial documents, scheduled or urgent.",
+      "We run 24 hours a day, including holidays, and when you call, a real person answers."
+    ]
+  },
+  "faq": {
+    "heading": "Questions about courier service in Tucson",
+    "items": [
+      {
+        "q": "Do you run in Tucson after hours and on holidays?",
+        "a": "Yes. Premier Courier runs 24 hours a day, 7 days a week, including holidays, across Pima County. Call (928) 533-3585 at any hour and a real person answers."
+      },
+      {
+        "q": "What can you carry in Tucson?",
+        "a": "Specimens, blood products, platelets, surgical trays, sterilized instruments, pharmaceuticals, dental impressions and lab work, records and supplies, and legal and financial documents."
+      },
+      {
+        "q": "Which towns are included?",
+        "a": "Tucson, in Pima County. We also serve Yavapai, Coconino, Maricopa, and Mohave counties."
+      },
+      {
+        "q": "How do I set up a regular route?",
+        "a": "Call (928) 533-3585 or request a quote online and ask for a scheduled route. Scheduled routes run without reminders."
+      },
+      {
+        "q": "How are medical items handled?",
+        "a": "Every item gets HIPAA-compliant handling from friendly, meticulous drivers your staff will know by name. We treat every item with the utmost care, no matter its value."
+      }
+    ]
+  },
+  "breadcrumb": [
+    {
+      "name": "Tucson",
+      "route": "/areas/tucson/"
+    }
+  ]
 }

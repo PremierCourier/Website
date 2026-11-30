@@ -2,10 +2,10 @@
   "route": "/services/pharmacy-delivery/",
   "template": "service",
   "status": "proposed",
-  "title": "Pharmacy Delivery",
+  "title": "Pharmacy Delivery Courier in Arizona",
   "description": "Prompt, discreet delivery of time-sensitive medications and pharmaceuticals, scheduled or urgent, 24/7 including holidays. Call (928) 533-3585.",
   "eyebrow": "Services",
-  "heading": "Pharmacy and pharmaceutical delivery",
+  "heading": "Pharmacy and pharmaceutical courier",
   "lead": "Prompt, discreet delivery of time-sensitive medications and pharmaceuticals. Scheduled runs and urgent ones, 24 hours a day, including holidays.",
   "carry": {
     "heading": "What we carry",
@@ -28,5 +28,43 @@
   "areaHeading": "Where we run",
   "closing": {
     "heading": "Scheduled routes that run without reminders."
-  }
+  },
+  "body": {
+    "heading": "Medications, delivered discreetly",
+    "paragraphs": [
+      "Pharmacies across Central and Northern Arizona use Premier Courier for prompt, discreet delivery of time-sensitive medications and pharmaceuticals, on a schedule or when it can’t wait.",
+      "We run 24 hours a day, including holidays, and treat every delivery with the utmost care, no matter its value."
+    ]
+  },
+  "faq": {
+    "heading": "Questions about pharmacy and pharmaceutical courier",
+    "items": [
+      {
+        "q": "Can you run urgent medication deliveries?",
+        "a": "Yes. Scheduled and urgent runs, 24 hours a day, including holidays. Call (928) 533-3585."
+      },
+      {
+        "q": "What hours do you run?",
+        "a": "24 hours a day, 7 days a week, including holidays. Call (928) 533-3585 at any hour and a real person answers."
+      },
+      {
+        "q": "Where do you deliver?",
+        "a": "Across Central and Northern Arizona: Yavapai, Coconino, Maricopa, Pima, and Mohave counties, including Prescott, Prescott Valley, Chino Valley, Sedona, Cottonwood, Jerome, Flagstaff, Phoenix, Mesa, Tempe, Scottsdale, Tucson, and Kingman."
+      }
+    ]
+  },
+  "serviceSchema": {
+    "name": "Pharmacy and pharmaceutical courier",
+    "serviceType": "Pharmacy delivery courier"
+  },
+  "breadcrumb": [
+    {
+      "name": "Services",
+      "route": "/services/"
+    },
+    {
+      "name": "Pharmacy and pharmaceutical courier",
+      "route": "/services/pharmacy-delivery/"
+    }
+  ]
 }

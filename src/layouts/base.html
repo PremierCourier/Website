@@ -6,19 +6,24 @@
 <title>{{ fullTitle }}</title>
 <meta name="description" content="{{ page.description }}">
 {{#if noindex}}<meta name="robots" content="noindex, nofollow">
-{{/if}}<link rel="canonical" href="{{ canonical }}">
-<meta property="og:type" content="website">
+{{/if}}{{#if canonical}}<link rel="canonical" href="{{ canonical }}">
+{{/if}}<meta property="og:type" content="website">
 <meta property="og:site_name" content="{{ site.legalName }}">
 <meta property="og:title" content="{{ fullTitle }}">
 <meta property="og:description" content="{{ page.description }}">
-<meta property="og:url" content="{{ canonical }}">
+{{#if canonical}}<meta property="og:url" content="{{ canonical }}">
+{{/if}}<meta property="og:image" content="{{ site.url }}/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{ site.legalName }}">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0B3556">
 <link rel="icon" type="image/png" href="{{ base }}/assets/img/favicon.png">
 <link rel="preload" href="{{ base }}/assets/fonts/inter-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="{{ base }}/assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>{{{ css }}}</style>
 <script>document.documentElement.classList.add('js')</script>
-<script type="application/ld+json">{{{ schemaJson }}}</script>
+<script type="application/ld+json">{{{ pageSchema }}}</script>
 </head>
 <body data-page-type="{{ page.template }}">
 <a class="skip-link" href="#main">Skip to content</a>

@@ -64,6 +64,25 @@ async function makeFavicon(logo, out) {
     .toFile(out);
 }
 
+// Open Graph image: the logo centered on white, 1200x630.
+async function makeOgImage(logo, out) {
+  if (!existsSync(logo)) return;
+  const mark = await sharp(logo).resize({ width: 960, withoutEnlargement: false }).png().toBuffer();
+  await sharp({ create: { width: 1200, height: 630, channels: 4, background: { r: 255, g: 255, b: 255, alpha: 1 } } })
+    .composite([{ input: mark, gravity: 'center' }])
+    .flatten({ background: '#ffffff' })
+    .png({ compressionLevel: 9, palette: true, quality: 90 })
+    .toFile(out);
+}
+
+// Redirect stub for a retired URL: GitHub Pages cannot send 301s, so the page refreshes
+// immediately, names the destination as canonical, and stays out of the index and sitemap.
+function redirectStub(to, canonical) {
+  const esc = (v) => v.replace(/&/g, '&amp;').replace(/"/g, '&quot;');
+  const href = esc(to);
+  return `<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<title>Redirecting</title>\n<meta name="robots" content="noindex">\n<link rel="canonical" href="${esc(canonical)}">\n<meta http-equiv="refresh" content="0; url=${href}">\n</head>\n<body data-redirect>\n<p><a href="${href}">Continue</a></p>\n</body>\n</html>\n`;
+}
+
 const readJson = async (p) => JSON.parse(await readFile(p, 'utf8'));
 
 async function loadDir(dir, ext) {
@@ -142,6 +161,7 @@ export async function build(targetName = process.env.BUILD_TARGET || 'local') {
     entry.belowFold = { ...entry, lazy: true };
   }
   await makeFavicon(path.join(SRC, 'assets/img/src/logo.png'), path.join(DIST, 'assets/img/favicon.png'));
+  await makeOgImage(path.join(SRC, 'assets/img/src/logo.png'), path.join(DIST, 'assets/img/og.png'));
   for (const f of await readdir(path.join(SRC, 'assets/img'))) {
     if (f.endsWith('.svg')) {
       const name = path.basename(f, '.svg');
@@ -176,7 +196,36 @@ export async function build(targetName = process.env.BUILD_TARGET || 'local') {
   const templates = await loadDir(path.join(SRC, 'pages'), '.html');
   const render = createRenderer(await loadDir(path.join(SRC, 'partials'), '.html'));
 
-  const schemaJson = JSON.stringify(shared.schema).replace(/</g, '\\u003c');
+  // One JSON-LD block per page: the LocalBusiness node first, then the page's breadcrumb
+  // and, on service pages, a Service node provided by the business.
+  const business = { ...shared.schema };
+  if (!business.sameAs?.length) delete business.sameAs;
+  const { '@context': context, ...businessNode } = business;
+  const pageSchemaFor = (page) => {
+    const url = shared.site.url + page.route;
+    const graph = [businessNode];
+    if (page.route !== '/' && page.route !== '/404.html' && page.breadcrumb) {
+      const trail = [{ name: 'Home', url: `${shared.site.url}/` }, ...page.breadcrumb.map((b) => ({ name: b.name, url: shared.site.url + b.route }))];
+      graph.push({
+        '@type': 'BreadcrumbList',
+        itemListElement: trail.map((b, i) => ({ '@type': 'ListItem', position: i + 1, name: b.name, item: b.url })),
+      });
+    }
+    if (page.serviceSchema) {
+      graph.push({
+        '@type': 'Service',
+        '@id': `${url}#service`,
+        name: page.serviceSchema.name,
+        serviceType: page.serviceSchema.serviceType,
+        description: page.description,
+        url,
+        provider: { '@id': businessNode['@id'] },
+        areaServed: businessNode.areaServed,
+        hoursAvailable: businessNode.openingHoursSpecification,
+      });
+    }
+    return JSON.stringify({ '@context': context, '@graph': graph }).replace(/</g, '\\u003c');
+  };
   const year = new Date().getFullYear();
 
   // Any content object with "photoId" gets `photo` (the lazy image entry) for {{> picture }}.
@@ -204,10 +253,10 @@ export async function build(targetName = process.env.BUILD_TARGET || 'local') {
       base,
       year,
       css,
-      schemaJson,
+      pageSchema: pageSchemaFor(page),
       sequence,
       noindex: target.noindex,
-      canonical: shared.site.url + (page.route === '/404.html' ? '/' : page.route),
+      canonical: page.route === '/404.html' ? null : shared.site.url + page.route,
       fullTitle: `${page.title} ${shared.site.titleSuffix}`,
       nav: links(shared.nav),
       footerServices: links(shared.footer.services),
@@ -233,6 +282,13 @@ export async function build(targetName = process.env.BUILD_TARGET || 'local') {
     path.join(DIST, 'robots.txt'),
     target.noindex ? 'User-agent: *\nDisallow: /\n' : `User-agent: *\nAllow: /\n\nSitemap: ${shared.site.url}/sitemap.xml\n`,
   );
+  for (const { from, to } of shared.redirects ?? []) {
+    if (routes.has(from)) throw new Error(`shared.json redirects: ${from} is a live page route`);
+    if (!routes.has(to.split('?')[0])) throw new Error(`shared.json redirects: ${from} points at missing route ${to}`);
+    const out = outputPath(from);
+    await mkdir(path.dirname(out), { recursive: true });
+    await writeFile(out, redirectStub(base + to, shared.site.url + to));
+  }
   await copyFile(path.join(CONTENT, 'llms.txt'), path.join(DIST, 'llms.txt'));
   if (target.cname) await writeFile(path.join(DIST, 'CNAME'), new URL(shared.site.url).host + '\n');
   await writeFile(path.join(DIST, '.nojekyll'), '');
