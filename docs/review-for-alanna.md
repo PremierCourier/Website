@@ -90,6 +90,6 @@ Built only from approved facts and phrases; each line still needs Alanna's OK.
 - [ ] **Longer area and service pages**: each now has a short introduction and a few common questions with answers, written from the approved facts (hours, counties, what we carry, HIPAA-compliant handling, a real person answers).
 - [ ] **Page titles** in browser tabs and Google now end in "| Premier Courier" and lead with what the page is about (for example "Medical & Business Courier in Flagstaff, AZ").
 - [ ] **Local details we could add**: anything true about specific runs (typical areas, how far you go from Prescott, which airports you serve) would make the area and airport pages stronger. Nothing like this is on the site until you confirm it.
-- [ ] **Profile links**: please send the links to your Google Business Profile, Yelp page, and LinkedIn page so search engines can connect them to the site.
+- [x] **Profile links**: Yelp and Google Business Profile are connected to the site. Please send the LinkedIn company page link too, if there is one.
 - [ ] **Home page top**: the animated blue cooler is gone; the top of the home page is now the headline, the short description, and the two buttons.
 - [ ] **Logo**: the same original logo, now sharpened to a higher resolution so it stays crisp on phones and high-resolution screens.

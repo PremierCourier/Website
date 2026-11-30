@@ -249,7 +249,10 @@
       "name": "Alanna Hanigan",
       "jobTitle": "Owner and Manager"
     },
-    "sameAs": []
+    "sameAs": [
+      "https://www.yelp.com/biz/premier-courier-prescott",
+      "https://www.google.com/search?kgmid=/g/11y56g3gsd"
+    ]
   },
   "handleBlock": {
     "heading": "Handled right, the first time.",

@@ -154,7 +154,8 @@ Reference feel: superpower.com (Daybreak Studio) — white canvas, one type fami
 - `/quote/?when=scheduled` pre-selects "scheduled" (target of the "Set Up a Scheduled Route" CTA).
 - SEO (2026-11-30): titles are `<keyword + place> | Premier Courier`; area and service pages carry `body` and `faq` blocks built only from Approved Facts; JSON-LD is one `@graph` per page (LocalBusiness + BreadcrumbList + Service on service pages); `og.png` (1200×630) is generated from the logo; 404 has no canonical.
 - Retired Squarespace URLs are listed in `shared.json` → `redirects` and built as noindex meta-refresh stubs (GitHub Pages cannot send 301s). The build refuses a redirect that shadows a live route or points at a missing one.
-- `shared.json` → `schema.sameAs` is empty until the Google Business Profile, Yelp, and LinkedIn URLs are confirmed; the build omits the field while it is empty.
+- `shared.json` → `schema.sameAs` lists Yelp (`/biz/premier-courier-prescott`) and the Google Business Profile by its stable entity URL (`google.com/search?kgmid=/g/11y56g3gsd`, resolved from the share.google link). LinkedIn not yet added. The build omits the field when empty.
+- The logo gets 1x/2x density variants (`DENSITY` in `scripts/images.js`), so 1x screens load the 200 px file.
 - Posts JSON to the Function URL from `content/shared.json`. Function sends email + SMS, returns 200; page shows "We'll call you shortly" with the phone number. On failure, show the phone number — the form is never the only path.
 - Function code, Twilio, and mail credentials live in `functions/quote/` and Azure settings. This site never holds secrets.
 - Abuse guards (Alanna is on call): allowed Origin required; honeypot or submit under 3 s → answered as success, nothing sent; plain form posts → email only; SMS capped per day (`SMS_DAILY_CAP`, default 20), email continues. SMS needs Twilio A2P 10DLC registration (or toll-free verification) before launch.

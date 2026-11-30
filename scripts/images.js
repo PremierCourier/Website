@@ -10,6 +10,9 @@ import sharp from 'sharp';
 const RASTER = new Set(['.png', '.jpg', '.jpeg']);
 const MAX_WIDTH = 960; // largest display is ~440 CSS px; 960 covers 2x screens
 const SMALL_WIDTH = 480; // phones: a ~320 CSS px slot at 1.5x
+// Fixed-size images drawn at half their source width (the header/footer logo): they get a 1x
+// variant and density descriptors, so 1x screens skip the 2x file.
+const DENSITY = new Set(['logo']);
 
 export async function processImages(srcDir, outDir, publicPrefix) {
   await mkdir(outDir, { recursive: true });
@@ -58,6 +61,18 @@ export async function processImages(srcDir, outDir, publicPrefix) {
       width,
       height,
     };
+
+    if (DENSITY.has(name)) {
+      const half = Math.round(width / 2);
+      const oneX = sharp(input).rotate().toColourspace('srgb').resize({ width: half });
+      await Promise.all([
+        oneX.clone().avif({ quality: 60, effort: 6 }).toFile(path.join(outDir, `${name}-1x.avif`)),
+        oneX.clone().webp({ quality: 85 }).toFile(path.join(outDir, `${name}-1x.webp`)),
+      ]);
+      manifest[name].densityAvif = `${publicPrefix}/${name}-1x.avif 1x, ${publicPrefix}/${name}.avif 2x`;
+      manifest[name].densityWebp = `${publicPrefix}/${name}-1x.webp 1x, ${publicPrefix}/${name}.webp 2x`;
+      continue;
+    }
 
     // Wide images also get a small variant; the picture partial offers both via srcset so
     // phones download the small one.
