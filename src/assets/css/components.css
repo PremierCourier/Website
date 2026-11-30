@@ -389,9 +389,10 @@
 
 .reel__controls {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: center;
-  gap: 20px;
+  gap: 12px 24px;
   margin-top: 8px;
 }
 

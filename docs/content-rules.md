@@ -144,6 +144,7 @@ Published automatically from the Google Business Profile (decided 2026-11-30): `
 - Verbatim, including the customer's spelling, punctuation, and emoji. The one correction is the owner's name: "Alana" becomes "Alanna" (a proper noun, not the customer's opinion).
 - Star-only reviews are not shown. Google's machine translations are dropped in favor of the reviewer's original words.
 - A review containing a forbidden string (below) is skipped and reported by the sync, never edited.
+- Yelp reviews are not shown on the site: Yelp's API returns only 3 truncated excerpts, requires a paid plan, and forbids storing review text beyond 24 hours, and copying from Yelp pages breaks its terms. The section links to the Yelp page instead (decided 2026-11-30).
 - Each card shows that review's own stars. No overall rating, review count, or `aggregateRating` in schema; the section links to the Google profile instead.
 - Reviews are exempt from the exclamation-point limit and Restricted language, not from Forbidden strings.
 

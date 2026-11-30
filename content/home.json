@@ -79,8 +79,9 @@
   },
   "testimonials": {
     "heading": "What customers say",
-    "more": "Read every review on Google",
-    "regionLabel": "Customer reviews"
+    "more": "Read our Google reviews",
+    "regionLabel": "Customer reviews",
+    "moreYelp": "Read our Yelp reviews"
   },
   "coverage": {
     "heading": "Based in Prescott. Serving five Arizona counties.",
