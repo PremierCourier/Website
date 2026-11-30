@@ -11,12 +11,12 @@ Everything on the preview is `status: proposed` until Alanna approves it. Verbat
 - [ ] **Syringe** — left out on purpose (a needle reads as injection rather than transport). Say if you'd like a capped syringe in a sealed pack added.
 - [ ] **No UI gradients** — the logo-gradient bands and buttons from the guide are retired in favour of flat brand blues.
 - [ ] **No copper/orange.** The call buttons are all brand blue: the bottom call bar on phones is solid blue, and the desktop "Call Now" button is outlined in blue.
-- [ ] **Logo**: a sharper version of the current logo (same design) is now used in the header, footer, and browser tab icon.
+- [x] **Logo**: back to the original logo (the redrawn version read as too glossy). Header, footer, and browser tab icon.
 
 ## 2. Photos
 
 - [ ] **Travis, Alanna, Dave, Sherry, Sergio, Brandon, Zaine** — the photos already on the current site, cropped to a consistent shape. OK to use?
-- [ ] **Johnna** — her current photo appears to be taken inside a client's building (supply shelves, exit sign, a badge). Site rules don't allow photos at a customer site, so she shows as a name with her initial. **Could Johnna send a new photo taken somewhere neutral** (or approve a tight crop of the existing one)?
+- [x] **Johnna**: shown with a tight crop of her published photo (no badge or signage visible). A neutral-background photo can replace it any time.
 
 ## 3. New copy written for the new site
 

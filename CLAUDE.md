@@ -10,7 +10,7 @@ Read this file fully before writing code. `@docs/brand-guide-internal.md` and `@
 - **Live:** preview only, at https://premiercourier.github.io/Website/ (noindex, no custom domain). Every push to `main` redeploys it (~2 min). Verified: all 18 pages 200, hero plays on laptop and phone, no source file reachable.
 - **Built:** all 18 routes (all `status: proposed`), the scroll-scrubbed cooler hero (72 desktop / 24 mobile frames, with the tube rack), the quote form, the Azure Function code (`functions/quote/`, 14 unit tests passing — **not deployed**), the DNS runbook, and Alanna's review list (`docs/review-for-alanna.md`).
 - **Blocking launch:** Alanna's review and written approval of every page; the Azure Function deployed and wired (see Open items); Twilio A2P 10DLC registration; the DNS cutover (`docs/dns-cutover.md`).
-- **Latest Lighthouse** (2026-09-23; mobile / desktop, all 18 pages pass): home 99 / 100, LCP 1.8 s / 0.5 s; every page LCP 1.7–1.8 s mobile. Hero frames fetched: mobile 321 KB (budget 900 KB), desktop 1,388 KB (budget 3.5 MB). The logo source is 400 px wide on purpose: at 600 px it pushed mobile LCP to 2.1 s.
+- **Latest Lighthouse** (2026-09-23; mobile / desktop, all 18 pages pass): home 99 / 100, LCP 1.8 s / 0.5 s; every page LCP 1.7–1.8 s mobile. Hero frames fetched: mobile 321 KB (budget 900 KB), desktop 1,388 KB (budget 3.5 MB). The logo is the original mark (288 px, padding trimmed); the AI-redrawn sharper version was rejected as too glossy. At 600 px the redrawn logo had pushed mobile LCP to 2.1 s.
 
 ## Non-negotiables
 
@@ -96,7 +96,7 @@ Reference feel: superpower.com (Daybreak Studio) — white canvas, one type fami
 - Blue carries the brand: nav, footer, headings, links, service cards. Courier Blue is 3.7:1 on white, so text-sized links, buttons, and eyebrows use Deep Blue; Courier Blue is for large type and non-text accents. No copper anywhere (removed 2026-09-23 at the project lead's instruction): the mobile bottom call bar is Deep Blue, and the desktop header Call Now button is outlined Deep Blue like the secondary buttons.
 - Dark bands: Navy Ink `#0B3556` background with white type, used for the how-we-handle-it section on home and the coverage section. Maximum two dark bands per page.
 - Photography: golden-hour Arizona light, full-bleed, real people and real vehicles from the shoot. Before the shoot: the 3D hero object on white, no stock.
-- Current photos (About page) are the ones already published on the Squarespace site: Travis, Alanna, and drivers Dave, Sherry, Sergio, Brandon, Zaine — cropped 4:5, converted from Display P3 to sRGB (converting, never just dropping the profile, or skin tones shift), metadata stripped. Johnna's published photo was taken inside what looks like a client facility, so she shows as her initial until a new photo arrives.
+- Current photos (About page) are the ones already published on the Squarespace site: Travis, Alanna, and drivers Johnna, Dave, Sherry, Brandon, Sergio, Zaine (that order, per Alanna) — cropped 4:5, converted from Display P3 to sRGB (converting, never just dropping the profile, or skin tones shift), metadata stripped. Johnna's published photo was taken inside what looks like a client facility; it is used as a tight head-and-shoulders crop that shows no badge, label, or signage beyond a generic exit sign. Replace it with a neutral-background photo when one arrives.
 
 ### 3D (scroll-scrubbed frame sequences — no 3D runtime)
 
