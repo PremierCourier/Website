@@ -489,6 +489,24 @@
   }
 }
 
+/* ---------- Card groups (services page: who we serve) ---------- */
+
+.card-group + .card-group {
+  margin-top: 48px;
+}
+
+.card-group__title {
+  margin: 32px 0 0;
+  font-size: var(--pc-text-h3);
+  color: var(--pc-text-2);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.card-group .cards {
+  margin-top: 16px;
+}
+
 /* ---------- Coverage ---------- */
 
 .area-list {

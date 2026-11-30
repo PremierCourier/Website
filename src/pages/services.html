@@ -10,21 +10,25 @@
   </div>
 </section>
 
-<section class="section section--tight" aria-labelledby="medical-heading">
+<section class="section section--tight" aria-labelledby="offer-heading">
   <div class="container">
-    <h2 class="section__heading reveal" id="medical-heading">{{ page.medical.heading }}</h2>
+    <h2 class="section__heading reveal" id="offer-heading">{{ page.offer.heading }}</h2>
     <ul class="cards">
-      {{#each page.medical.items}}{{> service-card }}{{/each}}
+      {{#each page.offer.items}}{{> service-card }}{{/each}}
     </ul>
   </div>
 </section>
 
-<section class="section section--alt" aria-labelledby="business-heading">
+<section class="section section--alt" aria-labelledby="audience-heading">
   <div class="container">
-    <h2 class="section__heading reveal" id="business-heading">{{ page.business.heading }}</h2>
-    <ul class="cards">
-      {{#each page.business.items}}{{> service-card }}{{/each}}
-    </ul>
+    <h2 class="section__heading reveal" id="audience-heading">{{ page.audience.heading }}</h2>
+    {{#each page.audience.groups}}<div class="card-group">
+      <h3 class="card-group__title reveal">{{ heading }}</h3>
+      <ul class="cards">
+        {{#each items}}{{> service-card }}{{/each}}
+      </ul>
+    </div>
+    {{/each}}
   </div>
 </section>
 
