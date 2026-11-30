@@ -144,7 +144,7 @@ Published automatically from the Google Business Profile (decided 2026-11-30): `
 - Verbatim, including the customer's spelling, punctuation, and emoji. The one correction is the owner's name: "Alana" becomes "Alanna" (a proper noun, not the customer's opinion).
 - Star-only reviews are not shown. Google's machine translations are dropped in favor of the reviewer's original words.
 - A review containing a forbidden string (below) is skipped and reported by the sync, never edited.
-- No star rating, review count, or `aggregateRating` in schema. The section links to the Google profile instead.
+- Each card shows that review's own stars. No overall rating, review count, or `aggregateRating` in schema; the section links to the Google profile instead.
 - Reviews are exempt from the exclamation-point limit and Restricted language, not from Forbidden strings.
 
 ## Who-we-serve copy (verbatim from the current site, approved)

@@ -121,11 +121,25 @@ export async function build(targetName = process.env.BUILD_TARGET || 'local') {
   // Customer reviews (scripts/reviews.js keeps content/data/reviews.json in sync with Google).
   const reviewsFile = path.join(CONTENT, 'data/reviews.json');
   const reviewsData = existsSync(reviewsFile) ? await readJson(reviewsFile) : { items: [] };
+  // The reel scrolls one full set, then a second, inert copy, so the loop is seamless.
+  const LONG_REVIEW = 260; // characters; longer quotes are clamped with "Read full review"
+  const reviewItems = reviewsData.items.map((r) => {
+    if (!r.name?.trim() || !r.text?.trim()) throw new Error(`content/data/reviews.json: review ${r.id} needs a name and text`);
+    const rating = Number.isInteger(r.rating) && r.rating >= 1 && r.rating <= 5 ? r.rating : null;
+    return {
+      name: r.name.trim(),
+      initial: r.name.trim().charAt(0).toUpperCase(),
+      paragraphs: r.text.split('\n').map((l) => l.trim()).filter(Boolean),
+      long: r.text.length > LONG_REVIEW,
+      rating,
+      stars: rating ? Array.from({ length: rating }, () => 1) : [],
+      clone: false,
+    };
+  });
   const reviews = {
-    items: reviewsData.items.map((r) => {
-      if (!r.name?.trim() || !r.text?.trim()) throw new Error(`content/data/reviews.json: review ${r.id} needs a name and text`);
-      return { name: r.name, paragraphs: r.text.split('\n').map((l) => l.trim()).filter(Boolean) };
-    }),
+    count: reviewItems.length,
+    loopSeconds: Math.max(30, reviewItems.length * 9),
+    loop: [...reviewItems, ...reviewItems.map((r) => ({ ...r, clone: true }))],
   };
   const pages = [];
   for (const f of (await readdir(CONTENT)).filter((f) => f.endsWith('.json') && f !== 'shared.json')) {

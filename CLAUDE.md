@@ -59,7 +59,7 @@ src/pages/        one template per route (see Pages)
 src/partials/     cta-bar, service-card, area-list, testimonial, how-we-handle, picture
 src/assets/css/   tokens.css, base.css, components.css — tokens.css is the only place colors/fonts are defined
 src/assets/img/   originals in img/src/, never committed larger than 4 MB, never with EXIF
-src/assets/js/    nav.js, motion.js (reveals), quote-form.js
+src/assets/js/    nav.js, motion.js (reveals), reel.js (reviews reel), quote-form.js
 scripts/          build.js, audit.js, images.js, sequence.js, stills.js, dev.js, deploy.js, lighthouse.js, lib/
 design/           frame production sources (outside the build; see the 3D section)
 functions/quote/  Azure Function (separate deploy; see functions/quote/README.md)
@@ -122,7 +122,7 @@ Reference feel: superpower.com (Daybreak Studio) — white canvas, one type fami
 ### Motion
 
 - Scroll reveals via `IntersectionObserver` + CSS transitions: sections fade and translate up 16px over 400–600ms, once, on entry. Headlines may stagger by word (60ms). Nothing delays reading: text is visible at ≥0.6 opacity before the transition starts. Elements are dimmed only after the visitor's first scroll and only while just below the fold, so a page that is loaded but never scrolled (audits, crawlers, print) is never dimmed.
-- No scroll-jacking, no horizontal scroll sections, no sticky-pinned storytelling. (The hero cooler being held centred on laptops while the page scrolls normally is the one sanctioned exception — see the 3D section.)
+- No scroll-jacking, no horizontal scroll sections, no sticky-pinned storytelling. One sanctioned exception (2026-11-30): the home page reviews reel, a single row of review cards that drifts left on a CSS loop (`.reel`, `src/assets/js/reel.js`). It never moves the page, pauses on hover, focus, its pause button, and while a review is open, and becomes a static grid under `prefers-reduced-motion: reduce`. Long reviews clamp to 7 lines with "Read full review", which opens a `<dialog>`. The second half of the track is an `inert`, `aria-hidden` copy so the loop is seamless.
 - `prefers-reduced-motion: reduce` disables reveals, parallax, and frame scrubbing; everything renders in its final state.
 - Layout: centered column, 1040px content max, 680px reading max, 8px radius everywhere, shadow `0 2px 12px rgba(11,53,86,0.08)`, ≥60% white space per viewport outside dark bands.
 - Icons: structural only (phone, clock, map pin). Maximum one decorative icon per page; zero preferred.

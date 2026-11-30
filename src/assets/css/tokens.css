@@ -49,6 +49,9 @@
   --pc-on-dark-2: rgba(255, 255, 255, 0.82);
   --pc-link-on-dark: var(--pc-sky);
   --pc-focus: var(--pc-primary);
+  --pc-star: #E8A317;
+  --pc-scrim: rgba(11, 53, 86, 0.55);
+  --pc-shadow-card: 0 1px 0 rgba(255, 255, 255, 0.9) inset, 0 18px 40px -26px rgba(11, 53, 86, 0.28), 0 3px 12px -6px rgba(11, 53, 86, 0.08);
 
   /* Type */
   --pc-font: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;

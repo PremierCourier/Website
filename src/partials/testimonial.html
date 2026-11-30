@@ -1,4 +1,7 @@
-<figure class="testimonial reveal" data-verbatim>
-  <blockquote class="testimonial__quote">{{#each paragraphs}}<p>{{ this }}</p>{{/each}}</blockquote>
-  <figcaption class="testimonial__name">{{ name }}</figcaption>
+<figure class="rc{{#if long}} is-long{{/if}}" data-verbatim{{#if clone}} data-clone aria-hidden="true" inert{{/if}}>
+  <span class="rc__mark" aria-hidden="true">&ldquo;</span>
+  {{#if rating}}<div class="rc__stars" role="img" aria-label="{{ rating }} out of 5 stars">{{#each stars}}<svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.2 6.6.8-4.9 4.5 1.3 6.6L12 18.9l-5.9 2.3 1.3-6.6-4.9-4.5 6.6-.8z"/></svg>{{/each}}</div>{{/if}}
+  <blockquote class="rc__quote">{{#each paragraphs}}<p>{{ this }}</p>{{/each}}</blockquote>
+  {{#if long}}<button class="rc__more" type="button">Read full review <span aria-hidden="true">&rarr;</span></button>{{/if}}
+  <figcaption class="rc__who"><span class="rc__avatar" aria-hidden="true">{{ initial }}</span><span class="rc__id"><span class="rc__name">{{ name }}</span><span class="rc__source">Google review</span></span></figcaption>
 </figure>
