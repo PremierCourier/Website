@@ -15,7 +15,7 @@ const IMAGE_EXT = new Set(['.png', '.jpg', '.jpeg', '.webp', '.avif']);
 const ALLOWLIST = ['womack'];
 const PAGE_WEIGHT_LIMIT = 450 * 1024; // excluding hero stills
 const SOURCE_IMAGE_LIMIT = 4 * 1024 * 1024;
-const NO_EXCLAMATION_PAGES = new Set(['service', 'how-we-handle']);
+const NO_EXCLAMATION_PAGES = new Set(['service', 'handle']);
 const RESTRICTED = [
   'logistics solutions', 'last-mile', 'seamless', 'cutting-edge', 'state-of-the-art',
   'leverage', 'game changer', 'disrupt', 'synergy', 'packages',

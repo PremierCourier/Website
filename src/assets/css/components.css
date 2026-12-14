@@ -18,6 +18,10 @@
   padding: 0 var(--pc-gutter);
 }
 
+.site-header__logo {
+  flex-shrink: 0;
+}
+
 .site-header__logo img {
   width: 200px;
   height: auto;
@@ -42,6 +46,7 @@
   font-size: var(--pc-text-small);
   font-weight: 500;
   text-decoration: none;
+  white-space: nowrap;
 }
 
 .site-nav__list a:hover {
@@ -890,26 +895,10 @@
 
 /* ---------- Responsive ---------- */
 
-@media (max-width: 1023px) {
-  .site-footer__inner {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
-
-@media (max-width: 768px) {
-  .site-header__inner {
-    min-height: 64px;
-    gap: 12px;
-  }
-
-  .site-header__logo img {
-    width: 164px;
-  }
-
-  .call-cue--header {
-    display: none;
-  }
-
+@media (max-width: 1151px) {
+  /* The nav collapses into the Menu toggle below 1152px, where the full row (logo, five
+     links, the quote button and the header call button) stops fitting on one line.
+     The header call button stays visible down to 768px. */
   .site-nav__toggle {
     display: inline-flex;
     align-items: center;
@@ -950,6 +939,27 @@
 
   .site-nav__quote {
     margin-top: 12px;
+  }
+}
+
+@media (max-width: 1023px) {
+  .site-footer__inner {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .site-header__inner {
+    min-height: 64px;
+    gap: 12px;
+  }
+
+  .site-header__logo img {
+    width: 164px;
+  }
+
+  .call-cue--header {
+    display: none;
   }
 
   .call-cue--bar {

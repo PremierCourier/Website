@@ -79,8 +79,9 @@ docs/             brand-guide-internal.md, content-rules.md, dns-cutover.md, rev
 | `/services/legal-and-financial-documents/` | service | Same-day, confidential (signature on delivery pending Alanna's confirmation) |
 | `/services/stat-and-after-hours/` | service | Urgent medical runs at any hour, including holidays |
 | `/services/airport-retrievals/` | service | Airport pickup and drop-off (home grid card links here) |
+| `/services/real-estate-documents/` | service | Signed contracts and closing documents for real estate offices (added 2026-12-15 at Alanna's request; "Real Estate Offices" card on /services/ links here) |
 | `/areas/prescott/` `/areas/prescott-valley/` `/areas/verde-valley/` `/areas/flagstaff/` `/areas/phoenix/` `/areas/tucson/` `/areas/kingman/` | area | Local intro, towns served, service list, coverage, FAQ, local CTA |
-| `/how-we-handle-it/` | page | HIPAA-compliant handling, every item treated with care, a real person answers 24/7. Chain of custody, signature on delivery, and temperature-appropriate transport wait for Alanna's confirmation (see content-rules.md) |
+| `/successful-deliveries/` | handle | Renamed from "How We Handle It" on 2026-12-15 at Alanna's request; `/how-we-handle-it/` redirects here. Carries the same reviews reel as home. HIPAA-compliant handling, every item treated with care, a real person answers 24/7. Chain of custody, signature on delivery, and temperature-appropriate transport wait for Alanna's confirmation (see content-rules.md) |
 | `/about/` | about | Origin story (approved text only), Alanna in first person, drivers |
 | `/quote/` | quote | Short form: pickup, drop-off, what, when, name, phone. Posts to Function |
 | `/contact/` | contact | Phone, email, hours, mailing address |
@@ -96,7 +97,7 @@ Reference feel: superpower.com (Daybreak Studio) — white canvas, one type fami
 - Type: Inter only (self-hosted woff2, weights 400/500/700/800). Headlines 700–800, tight leading, up to 72px on desktop. Body 400 at 17–18px. No serif on the web.
 - Color (tokens.css): `--pc-primary #178EC7`, `--pc-deep #0A5A96`, `--pc-navy #0B3556`, `--pc-sky #6BADDF`, `--pc-steel #608CBE`, `--pc-bg #FFFFFF`, `--pc-bg-alt #F3F7FB`, `--pc-text #0B3556`, `--pc-text-2 #5A6B7C`, `--pc-border #D9E3EC`.
 - Blue carries the brand: nav, footer, headings, links, service cards. Courier Blue is 3.7:1 on white, so text-sized links, buttons, and eyebrows use Deep Blue; Courier Blue is for large type and non-text accents. No copper anywhere (removed 2026-09-23 at the project lead's instruction): the mobile bottom call bar is Deep Blue, and the desktop header Call Now button is outlined Deep Blue like the secondary buttons.
-- Dark bands: Navy Ink `#0B3556` background with white type, used for the how-we-handle-it section on home and the coverage section. Maximum two dark bands per page.
+- Dark bands: Navy Ink `#0B3556` background with white type, used for the "Handled right, the first time." section on home and the coverage section. Maximum two dark bands per page.
 - Photography: golden-hour Arizona light, full-bleed, real people and real vehicles from the shoot. Before the shoot: the 3D hero object on white, no stock.
 - Current photos (About page) are the ones already published on the Squarespace site: Travis, Alanna, and drivers Johnna, Dave, Sherry, Brandon, Sergio, Zaine (that order, per Alanna) — cropped 4:5, converted from Display P3 to sRGB (converting, never just dropping the profile, or skin tones shift), metadata stripped. Johnna's published photo was taken inside what looks like a client facility; it is used as a tight head-and-shoulders crop that shows no badge, label, or signage beyond a generic exit sign. Replace it with a neutral-background photo when one arrives.
 

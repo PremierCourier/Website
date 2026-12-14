@@ -109,6 +109,11 @@
             "route": "/services/legal-and-financial-documents/"
           },
           {
+            "name": "Real Estate Offices",
+            "line": "Signed contracts and closing documents delivered securely, on your timeline.",
+            "route": "/services/real-estate-documents/"
+          },
+          {
             "name": "And More",
             "line": "If it needs to get there fast and handled right, we'll make it happen.",
             "route": "/quote/"

@@ -1,0 +1,71 @@
+{
+  "route": "/services/real-estate-documents/",
+  "template": "service",
+  "status": "proposed",
+  "title": "Real Estate Document Courier",
+  "description": "Same-day, confidential delivery of signed contracts and closing documents for real estate offices across Central and Northern Arizona. Call (928) 533-3585.",
+  "eyebrow": "Services",
+  "heading": "Real estate document courier",
+  "lead": "Signed contracts and closing documents delivered securely, on your timeline.",
+  "carry": {
+    "heading": "What we carry",
+    "items": [
+      "Signed contracts and addenda",
+      "Closing documents",
+      "Confidential materials",
+      "Time-sensitive paperwork"
+    ]
+  },
+  "outcome": "One phone number. A real person answers, any hour.",
+  "serve": {
+    "heading": "Who we work with",
+    "items": [
+      {
+        "name": "Real Estate Offices",
+        "line": "Signed contracts and closing documents delivered securely, on your timeline."
+      }
+    ]
+  },
+  "areaHeading": "Where we run",
+  "closing": {
+    "heading": "Scheduled routes that run without reminders."
+  },
+  "body": {
+    "heading": "Same-day and confidential",
+    "paragraphs": [
+      "Real estate offices use Premier Courier for same-day, confidential delivery of signed contracts, closing documents, and other time-sensitive paperwork.",
+      "We run 24 hours a day, including holidays, and when you call, a real person answers."
+    ]
+  },
+  "faq": {
+    "heading": "Questions about real estate document courier",
+    "items": [
+      {
+        "q": "Can you deliver closing documents the same day?",
+        "a": "Yes. Same-day delivery of signed contracts and closing documents. Call (928) 533-3585."
+      },
+      {
+        "q": "What hours do you run?",
+        "a": "24 hours a day, 7 days a week, including holidays. Call (928) 533-3585 at any hour and a real person answers."
+      },
+      {
+        "q": "Where do you deliver?",
+        "a": "Across Central and Northern Arizona: Yavapai, Coconino, Maricopa, Pima, and Mohave counties, including Prescott, Prescott Valley, Chino Valley, Sedona, Cottonwood, Jerome, Flagstaff, Phoenix, Mesa, Tempe, Scottsdale, Tucson, and Kingman."
+      }
+    ]
+  },
+  "serviceSchema": {
+    "name": "Real estate document courier",
+    "serviceType": "Real estate document courier"
+  },
+  "breadcrumb": [
+    {
+      "name": "Services",
+      "route": "/services/"
+    },
+    {
+      "name": "Real estate document courier",
+      "route": "/services/real-estate-documents/"
+    }
+  ]
+}

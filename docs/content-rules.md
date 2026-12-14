@@ -32,7 +32,7 @@ The only source of facts, claims, and verbatim copy for this site. `npm run audi
 | Any on-time percentage, delivery count, years-of-service figure for a driver | No approved number exists |
 | The proposed first-person line "No answering service. When you call, you get the owner." | Withdrawn — the site no longer says the owner answers |
 | Testimonials from anywhere other than the Google sync | Needs the customer's approval for public use. Google reviews follow Customer reviews below |
-| Chain of custody | Process claim, unconfirmed. Not on `/how-we-handle-it/` or anywhere else until Alanna confirms |
+| Chain of custody | Process claim, unconfirmed. Not on `/successful-deliveries/` or anywhere else until Alanna confirms |
 | Temperature-appropriate transport | Process claim, unconfirmed. Same |
 | Signature on delivery | Process claim, unconfirmed. Same — including the legal-and-financial service page |
 
@@ -87,7 +87,7 @@ most trusted
 | Em dashes (—) anywhere in site copy | A period, comma, colon, or parentheses. Approved lines below are published this way |
 | "24 hours a day, 7 days a week, including holidays" (hours field) | "24x7 (Incl. Holidays)" |
 
-Exclamation points: at most one per page in our own copy; none on service pages or the how-we-handle-it page. Verbatim testimonials don't count toward the limit and are never edited to meet it.
+Exclamation points: at most one per page in our own copy; none on service pages or the successful-deliveries page. Verbatim testimonials don't count toward the limit and are never edited to meet it.
 
 ## Approved positioning copy
 
@@ -163,9 +163,10 @@ Published automatically from the Google Business Profile (decided 2026-11-30): `
 | Law Firms | Same-day, discreet delivery of legal documents, filings, and confidential materials. |
 | Dentists | Reliable pickup and delivery of impressions, lab work, and supplies to keep your schedule running. |
 | Accountant Offices | Secure same-day delivery of sensitive financial documents, tax season and beyond. |
+| Real Estate Offices | Signed contracts and closing documents delivered securely, on your timeline. *(new 2026-12-15, Alanna asked for real estate offices; line written for her approval)* |
 | And More | If it needs to get there fast and handled right, we'll make it happen. |
 
-Order on the site: medical audiences first (Hospitals, Labs, Emergency Rooms, Operating Rooms, Sterile Processing, Pharmacies, Doctor Offices, Dentists), then Law Firms, Accountant Offices, Airport Retrievals, And More.
+Order on the site: medical audiences first (Hospitals, Labs, Emergency Rooms, Operating Rooms, Sterile Processing, Pharmacies, Doctor Offices, Dentists), then Law Firms, Accountant Offices, Real Estate Offices, Airport Retrievals, And More.
 
 ## Privacy rules for all site content
 

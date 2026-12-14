@@ -94,3 +94,12 @@ Built only from approved facts and phrases; each line still needs Alanna's OK.
 - [ ] **Home page top**: the animated blue cooler is gone; the top of the home page is now the headline, the short description, and the two buttons.
 - [ ] **Logo**: the same original logo, now sharpened to a higher resolution so it stays crisp on phones and high-resolution screens.
 - [ ] **Customer reviews**: "What customers say" now shows all 10 of your Google reviews that have written comments, word for word, newest first, in a row of cards that slowly scrolls (it stops when you hover, tap pause, or open a long review), with links to your Google and Yelp pages. (Yelp doesn't allow its reviews to be copied onto other sites, so those stay on Yelp.) New Google reviews will appear on the site automatically each week.
+
+## Added 2026-12-15 (Alanna's Dec 12 messages)
+
+- [ ] **"How We Handle It" is now "Successful Deliveries"** in the menu, the footer, the home page link and the page itself. The old address forwards to the new one.
+- [ ] **Reviews on the Successful Deliveries page**: the same scrolling Google reviews as the home page, with the Google and Yelp links.
+- [ ] **"There is no answering service, day or night." removed** from the Successful Deliveries page, matching the About page. The line still appears on Contact ("Any hour, including holidays. There is no answering service.") and on the STAT & After-Hours page. Keep or remove there too?
+- [ ] **Real Estate Offices** added to "Who we serve": "Signed contracts and closing documents delivered securely, on your timeline." It opens a new page, **Real estate document courier**, which lists signed contracts and addenda, closing documents, confidential materials and time-sensitive paperwork, and is linked in the footer. Please confirm what you carry for real estate offices.
+- [x] **Menu**: on screens narrower than 1152 pixels the menu now folds into the Menu button, so the longer label never squeezes the logo.
+

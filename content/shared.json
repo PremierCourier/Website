@@ -46,8 +46,8 @@
       "route": "/services/"
     },
     {
-      "label": "How We Handle It",
-      "route": "/how-we-handle-it/"
+      "label": "Successful Deliveries",
+      "route": "/successful-deliveries/"
     },
     {
       "label": "About",
@@ -87,6 +87,10 @@
       {
         "label": "Airport Retrievals",
         "route": "/services/airport-retrievals/"
+      },
+      {
+        "label": "Real Estate Documents",
+        "route": "/services/real-estate-documents/"
       }
     ],
     "areas": [
@@ -121,8 +125,8 @@
     ],
     "company": [
       {
-        "label": "How We Handle It",
-        "route": "/how-we-handle-it/"
+        "label": "Successful Deliveries",
+        "route": "/successful-deliveries/"
       },
       {
         "label": "About",
@@ -276,9 +280,13 @@
         "body": "Friendly, meticulous drivers your staff will know by name."
       }
     ],
-    "linkLabel": "How we handle it"
+    "linkLabel": "Successful deliveries"
   },
   "redirects": [
+    {
+      "from": "/how-we-handle-it/",
+      "to": "/successful-deliveries/"
+    },
     {
       "from": "/home/",
       "to": "/"

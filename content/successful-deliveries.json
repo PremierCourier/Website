@@ -1,13 +1,16 @@
 {
-  "route": "/how-we-handle-it/",
+  "route": "/successful-deliveries/",
   "template": "handle",
   "status": "proposed",
-  "title": "How We Handle Medical Deliveries",
-  "description": "HIPAA-compliant handling, the same care for every item, 24/7 including holidays, and a real person on the phone. How Premier Courier handles every run.",
-  "eyebrow": "How we handle it",
+  "title": "Successful Medical Deliveries",
+  "description": "HIPAA-compliant handling, the same care for every item, 24/7 including holidays, and a real person on the phone. What every Premier Courier delivery gets.",
+  "scripts": [
+    "reel.js"
+  ],
+  "eyebrow": "Successful deliveries",
   "heading": "Handled right, the first time.",
   "lead": "Deliveries that arrive when promised, in the condition they left.",
-  "pointsLabel": "How we handle every run",
+  "pointsLabel": "What every delivery gets",
   "points": [
     {
       "title": "HIPAA-compliant handling",
@@ -27,16 +30,21 @@
     }
   ],
   "owner": {
-    "heading": "One phone number. A real person answers, any hour.",
-    "body": "There is no answering service, day or night."
+    "heading": "One phone number. A real person answers, any hour."
+  },
+  "testimonials": {
+    "heading": "What customers say",
+    "more": "Read our Google reviews",
+    "regionLabel": "Customer reviews",
+    "moreYelp": "Read our Yelp reviews"
   },
   "closing": {
     "heading": "Scheduled routes that run without reminders."
   },
   "breadcrumb": [
     {
-      "name": "How We Handle It",
-      "route": "/how-we-handle-it/"
+      "name": "Successful Deliveries",
+      "route": "/successful-deliveries/"
     }
   ]
 }
