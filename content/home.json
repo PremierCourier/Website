@@ -66,9 +66,19 @@
         "route": "/services/legal-and-financial-documents/"
       },
       {
+        "name": "Real Estate Offices",
+        "line": "Signed contracts and closing documents delivered securely, on your timeline.",
+        "route": "/services/real-estate-documents/"
+      },
+      {
         "name": "Airport Retrievals",
         "line": "Pickup and drop-off at the airport, on your timeline.",
         "route": "/services/airport-retrievals/"
+      },
+      {
+        "name": "Personal Deliveries",
+        "line": "Personal items and documents, picked up and delivered on your timeline.",
+        "route": "/services/personal-deliveries/"
       },
       {
         "name": "And More",

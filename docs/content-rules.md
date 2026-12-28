@@ -22,7 +22,7 @@ The only source of facts, claims, and verbatim copy for this site. `npm run audi
 | Drivers handle every item in a HIPAA-compliant manner | Wording is exactly "HIPAA-compliant handling" or "HIPAA-compliant" |
 | Items carried: specimens, blood products, platelets, surgical trays, sterilized instruments, pharmaceuticals, legal documents, financial documents, dental impressions and lab work, records and supplies | Service pages |
 | Audiences served: hospitals, labs, emergency rooms, operating rooms, sterile processing departments, physician offices, dentists, pharmacies, law firms, accountant offices, airport retrievals | Who-we-serve grid |
-| A real person answers the phone; no answering service | Home, About, Contact. Never say the owner or one named person answers — it reads as a business that depends on one person |
+| A real, honest person answers the phone; no AI bots or automated prompts | Home, About, Contact, STAT. Alanna's wording (2026-12-28). Never say the owner or one named person answers — it reads as a business that depends on one person |
 
 ## Do not publish (until Alanna confirms in writing)
 
@@ -164,9 +164,19 @@ Published automatically from the Google Business Profile (decided 2026-11-30): `
 | Dentists | Reliable pickup and delivery of impressions, lab work, and supplies to keep your schedule running. |
 | Accountant Offices | Secure same-day delivery of sensitive financial documents, tax season and beyond. |
 | Real Estate Offices | Signed contracts and closing documents delivered securely, on your timeline. *(new 2026-12-15, Alanna asked for real estate offices; line written for her approval)* |
+| Personal Deliveries | Personal items and documents, picked up and delivered on your timeline. *(new 2026-12-29, Alanna asked for personal deliveries; line written for her approval)* |
 | And More | If it needs to get there fast and handled right, we'll make it happen. |
 
-Order on the site: medical audiences first (Hospitals, Labs, Emergency Rooms, Operating Rooms, Sterile Processing, Pharmacies, Doctor Offices, Dentists), then Law Firms, Accountant Offices, Real Estate Offices, Airport Retrievals, And More.
+Order on the site: medical audiences first (Hospitals, Labs, Emergency Rooms, Operating Rooms, Sterile Processing, Pharmacies, Doctor Offices, Dentists), then Law Firms, Accountant Offices, Real Estate Offices, Airport Retrievals, Personal Deliveries, And More.
+
+## Retired wording
+
+Taken off the site at Alanna's request. The audit fails if either comes back in our own copy (`RETIRED` in `scripts/audit.js`).
+
+| Wording | Use instead |
+|---|---|
+| "There is no answering service" | "A real, honest person answers. No AI bots or automated prompts." (she found the old line confusing, 2026-12-28) |
+| "How we handle it" | "Successful Deliveries" (2026-12-12) |
 
 ## Privacy rules for all site content
 

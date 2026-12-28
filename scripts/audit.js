@@ -20,6 +20,8 @@ const RESTRICTED = [
   'logistics solutions', 'last-mile', 'seamless', 'cutting-edge', 'state-of-the-art',
   'leverage', 'game changer', 'disrupt', 'synergy', 'packages',
 ];
+// Wording Alanna asked to have taken off the site: docs/content-rules.md → Retired wording.
+const RETIRED = ['answering service', 'how we handle it'];
 
 async function walk(dir) {
   const out = [];
@@ -158,6 +160,7 @@ export async function audit() {
     const limit = NO_EXCLAMATION_PAGES.has(type) ? 0 : 1;
     if (bangs > limit) fail(r, `${bangs} exclamation points in our copy (limit ${limit})`);
     for (const term of RESTRICTED) if (wordRe(term).test(ours)) warn(r, `restricted language "${term}" in our copy`);
+    for (const term of RETIRED) if (wordRe(term).test(ours)) fail(r, `retired wording "${term}" in our copy`);
 
     // Meta
     if (!/<html[^>]*\slang="en"/.test(html)) fail(r, 'missing <html lang="en">');
@@ -244,6 +247,15 @@ export async function audit() {
     for (const src of attrValues(html, 'img', 'src').filter((s) => s.endsWith('.svg'))) weight += await sizeOf(toDistPath(src));
     for (const f of fonts) weight += await sizeOf(f);
     if (weight > PAGE_WEIGHT_LIMIT) fail(r, `page weight ${(weight / 1024).toFixed(0)} KB exceeds 450 KB`);
+  }
+
+  // {{#if exists./route/}} hides its content without an error once the route is renamed or removed.
+  for (const file of await walk(path.join(ROOT, 'src'))) {
+    if (path.extname(file) !== '.html') continue;
+    const r = path.relative(ROOT, file).split(path.sep).join('/');
+    for (const [, route] of (await readFile(file, 'utf8')).matchAll(/\bexists\.(\/[^\s}]*)/g)) {
+      if (!pages.has(`${route.slice(1)}index.html`)) fail(r, `tests for ${route}, which is not a page`);
+    }
   }
 
   // Root files per target.

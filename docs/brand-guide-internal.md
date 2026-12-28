@@ -61,7 +61,7 @@ Premier Courier was founded by Travis Womack, an entrepreneur from childhood, wh
 
 ### The Owner Is the Brand
 
-> **Phone rule (2026-09-23):** never say the owner, Alanna, or "one person" answers the phone — it reads as a business that depends on one person. Say a real person answers; "no answering service" is fine. The owner stays visible through her story, her voice on About, and her relationships.
+> **Phone rule (2026-09-23):** never say the owner, Alanna, or "one person" answers the phone — it reads as a business that depends on one person. Say a real, honest person answers, with no AI bots or automated prompts. Do not write "no answering service" (retired 2026-12-28: Alanna found it confusing). The owner stays visible through her story, her voice on About, and her relationships.
 
 Alanna is personally involved in daily operations, knows customers individually, and keeps her phone with her for any delivery need. She does not use an answering service by choice. This is the brand’s primary differentiator against larger couriers and must remain visible in the voice, the About content, and the customer-service claims.
 
@@ -446,7 +446,7 @@ Structural icons that identify an object (a phone for the phone number, a clock 
 
 - Prescott and Northern Arizona local pride
 
-- The owner’s voice: why no answering service, what ‘on time’ actually takes
+- The owner’s voice: why a real person always answers, what ‘on time’ actually takes
 
 - Customer reviews (approved and attributed)
 

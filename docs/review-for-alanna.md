@@ -32,8 +32,8 @@ Built only from approved facts and phrases; each line still needs Alanna's OK.
 - Each page ends with one of the brand guide's approved outcome lines ("Results that never wait on logistics.", etc.).
 
 **Changed line (was on the approved list)**
-- "One phone number, one person, any hour." now reads **"One phone number. A real person answers, any hour."** It appears on How we handle it, About, Clinic and dental, and Legal and financial documents. "One person" suggested everything depends on a single person being available; the point is that a human answers, not a machine or an answering service.
-- For the same reason, the site no longer says "the owner answers" or "Alanna answers" anywhere (home, contact, area pages, how we handle it, search descriptions). It says **"a real person answers"** instead, and keeps "there is no answering service."
+- "One phone number, one person, any hour." now reads **"One phone number. A real person answers, any hour."** It appears on How we handle it, About, Clinic and dental, and Legal and financial documents. "One person" suggested everything depends on a single person being available; the point is that a human answers, not a machine.
+- For the same reason, the site no longer says "the owner answers" or "Alanna answers" anywhere (home, contact, area pages, how we handle it, search descriptions). It says **"a real person answers"** instead.
 
 **Area pages** (Prescott, Flagstaff, Phoenix, Tucson, Kingman)
 - Headings ("Based in Prescott.", "Flagstaff and Coconino County.", …) and the one-line intro on each.
@@ -47,10 +47,9 @@ Built only from approved facts and phrases; each line still needs Alanna's OK.
 
 **About** (reordered: Alanna first, then the origin story)
 - Headline (home and About): "Serving Central and Northern Arizona since 1999. Owned and operated by Alanna since 2014."
-- Under it: "A real person answers the phone — there is no answering service."
 
 **Contact / Quote / 404**
-- Contact heading: "Call (928) 533-3585. A real person answers." and under it: "Any hour, including holidays. There is no answering service."
+- Contact heading: "Call (928) 533-3585." and under it: "Any hour, including holidays. A real, honest person answers. No AI bots or automated prompts."
 - Quote intro: "Tell us what's going where, and when. For anything urgent, call (928) 533-3585."
 - Under the addresses: "Please don't include patient names or health information."
 - When "Now" is chosen: "For a pickup right now, calling is fastest: (928) 533-3585"
@@ -99,7 +98,15 @@ Built only from approved facts and phrases; each line still needs Alanna's OK.
 
 - [ ] **"How We Handle It" is now "Successful Deliveries"** in the menu, the footer, the home page link and the page itself. The old address forwards to the new one.
 - [ ] **Reviews on the Successful Deliveries page**: the same scrolling Google reviews as the home page, with the Google and Yelp links.
-- [ ] **"There is no answering service, day or night." removed** from the Successful Deliveries page, matching the About page. The line still appears on Contact ("Any hour, including holidays. There is no answering service.") and on the STAT & After-Hours page. Keep or remove there too?
+- [x] **"There is no answering service, day or night." removed** from the Successful Deliveries page, matching the About page. (Contact and STAT & After-Hours followed on December 29, below.)
 - [ ] **Real Estate Offices** added to "Who we serve": "Signed contracts and closing documents delivered securely, on your timeline." It opens a new page, **Real estate document courier**, which lists signed contracts and addenda, closing documents, confidential materials and time-sensitive paperwork, and is linked in the footer. Please confirm what you carry for real estate offices.
 - [x] **Menu**: on screens narrower than 1152 pixels the menu now folds into the Menu button, so the longer label never squeezes the logo.
 
+## Added 2026-12-29 (Alanna's Dec 28 email)
+
+- [ ] **Bigger logo**: half again as wide in the top corner on a computer, and about 40% wider on a phone.
+- [ ] **"There is no answering service" is gone from the whole site.** In its place: "A real, honest person answers. No AI bots or automated prompts." It is on the Contact page and the STAT & After-Hours page.
+- [ ] **Real Estate Offices and Personal Deliveries** are now under "Who we serve" on the home page and the Services page, and under "Who we work with" on the Legal & Financial page. All four cards there can be clicked.
+- [ ] **New page: Personal delivery courier.** It says "Personal items and documents, picked up and delivered on your timeline." Please confirm what you carry for personal deliveries, and anything you do not.
+- [ ] **"How we handle it"** now reads "Successful deliveries" at the bottom of every "Handled right, the first time." section too.
+- [x] **Contact page on phones**: the phone number in the headline ran off the edge of the screen. It now fits.

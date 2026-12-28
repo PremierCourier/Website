@@ -1,0 +1,86 @@
+{
+  "route": "/services/personal-deliveries/",
+  "template": "service",
+  "status": "proposed",
+  "title": "Personal Delivery Courier",
+  "description": "Personal courier deliveries across Central and Northern Arizona, on your timeline, 24/7 including holidays. Call (928) 533-3585.",
+  "eyebrow": "Services",
+  "heading": "Personal delivery courier",
+  "lead": "Personal items and documents, picked up and delivered on your timeline.",
+  "body": {
+    "heading": "On your timeline",
+    "paragraphs": [
+      "Premier Courier runs personal deliveries along with its medical and business runs. Tell us where it is, where it needs to go, and when. If it needs to get there fast and handled right, we'll make it happen.",
+      "We run 24 hours a day, including holidays, and when you call, a real person answers."
+    ]
+  },
+  "carry": {
+    "heading": "What we handle",
+    "items": [
+      "Personal items",
+      "Personal documents",
+      "Special requests"
+    ]
+  },
+  "outcome": "We treat every item with the utmost care, no matter its value.",
+  "serve": {
+    "heading": "Other deliveries we run",
+    "items": [
+      {
+        "name": "Legal and financial documents",
+        "line": "Same-day, discreet delivery of filings, legal documents, and financial documents.",
+        "route": "/services/legal-and-financial-documents/"
+      },
+      {
+        "name": "Real estate documents",
+        "line": "Same-day, confidential delivery of signed contracts and closing documents.",
+        "route": "/services/real-estate-documents/"
+      },
+      {
+        "name": "Airport retrievals",
+        "line": "Pickup and drop-off at the airport, on your timeline.",
+        "route": "/services/airport-retrievals/"
+      },
+      {
+        "name": "And More",
+        "line": "If it needs to get there fast and handled right, we'll make it happen.",
+        "route": "/quote/"
+      }
+    ]
+  },
+  "areaHeading": "Where we run",
+  "closing": {
+    "heading": "Call (928) 533-3585. A real person answers."
+  },
+  "faq": {
+    "heading": "Questions about personal deliveries",
+    "items": [
+      {
+        "q": "How do I book a personal delivery?",
+        "a": "Call (928) 533-3585 with the pickup and drop-off points, or request a quote online."
+      },
+      {
+        "q": "What hours do you run?",
+        "a": "24 hours a day, 7 days a week, including holidays. Call (928) 533-3585 at any hour and a real person answers."
+      },
+      {
+        "q": "Where do you deliver?",
+        "a": "Across Central and Northern Arizona: Yavapai, Coconino, Maricopa, Pima, and Mohave counties, including Prescott, Prescott Valley, Chino Valley, Sedona, Cottonwood, Jerome, Flagstaff, Phoenix, Mesa, Tempe, Scottsdale, Tucson, and Kingman."
+      }
+    ]
+  },
+  "serviceSchema": {
+    "name": "Personal delivery courier",
+    "serviceType": "Personal courier"
+  },
+  "breadcrumb": [
+    {
+      "name": "Services",
+      "route": "/services/"
+    },
+    {
+      "name": "Personal deliveries",
+      "route": "/services/personal-deliveries/"
+    }
+  ]
+}

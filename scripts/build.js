@@ -32,14 +32,18 @@ const REQUIRED_PAGE_FIELDS = ['route', 'template', 'status', 'title', 'descripti
 // crop stops at the transparent gap before the wordmark.
 // The phone number never breaks across lines ("533-" / "3585"). Only visible text in <body>
 // is wrapped; attributes, <head>, and <script>/<style> contents are left alone. Spaces next to
-// the number become non-breaking, since flex containers (buttons) would drop them.
+// the number become non-breaking, since flex containers (buttons) would drop them. The page
+// title is the exception: "Call (928) 533-3585" is wider than a phone at that size, so it may
+// break after "Call".
 function keepPhoneTogether(html, number) {
   const start = html.indexOf('<body');
   const head = html.slice(0, start);
   const body = html.slice(start).split(/(<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>)/);
-  return head + body.map((part, i) => (i % 2 ? part : part.replace(/>([^<]+)</g, (m, text) =>
-    '>' + text.split(number).map((t, j, all) => (j > 0 ? t.replace(/^ /, '&nbsp;') : t)
-      .replace(j < all.length - 1 ? / $/ : /(?!)/, '&nbsp;')).join(`<span class="nowrap">${number}</span>`) + '<'))).join('');
+  return head + body.map((part, i) => (i % 2 ? part : part.replace(/(<h1\b[^>]*)?>([^<]+)(?=<)/g, (m, h1 = '', text) => {
+    const space = h1 ? ' ' : '&nbsp;';
+    return h1 + '>' + text.split(number).map((t, j, all) => (j > 0 ? t.replace(/^ /, space) : t)
+      .replace(j < all.length - 1 ? / $/ : /(?!)/, space)).join(`<span class="nowrap">${number}</span>`);
+  }))).join('');
 }
 
 async function makeFavicon(logo, out) {

@@ -8,27 +8,30 @@
   border-bottom: 1px solid var(--pc-border);
 }
 
+/* The row is wider than the content column, so it starts on the column's left edge (the logo
+   lines up with the headlines) and runs on to the right. */
 .site-header__inner {
+  --pc-column-edge: max(var(--pc-gutter), calc((100% - var(--pc-content)) / 2));
   display: flex;
   align-items: center;
-  gap: 24px;
-  max-width: calc(var(--pc-content) + 2 * var(--pc-gutter));
+  gap: 20px;
   min-height: var(--pc-header-h);
-  margin: 0 auto;
-  padding: 0 var(--pc-gutter);
+  padding: 0 var(--pc-gutter) 0 var(--pc-column-edge);
 }
 
+/* The logo is the only part of the row that gives way when space is tight. */
 .site-header__logo {
-  flex-shrink: 0;
+  flex: 0 1 300px;
+  min-width: 200px;
 }
 
 .site-header__logo img {
-  width: 200px;
-  height: auto;
+  width: 100%;
 }
 
-.site-nav {
-  margin-left: auto;
+.site-nav,
+.call-cue--header {
+  flex-shrink: 0;
 }
 
 .site-nav__toggle {
@@ -38,7 +41,7 @@
 .site-nav__list {
   display: flex;
   align-items: center;
-  gap: 24px;
+  gap: 20px;
 }
 
 .site-nav__list a {
@@ -663,6 +666,13 @@
   letter-spacing: -0.03em;
 }
 
+/* "Call (928) 533-3585." is a little wider than the reading column. It stays on one line where
+   the screen has room and breaks after "Call" where it does not. */
+.page-head__title--phone {
+  width: max-content;
+  max-width: calc(100vw - 2 * var(--pc-gutter));
+}
+
 .link-list {
   display: flex;
   flex-wrap: wrap;
@@ -895,10 +905,18 @@
 
 /* ---------- Responsive ---------- */
 
-@media (max-width: 1151px) {
-  /* The nav collapses into the Menu toggle below 1152px, where the full row (logo, five
+@media (max-width: 1279px) {
+  /* The nav collapses into the Menu toggle below 1280px, where the full row (logo, four
      links, the quote button and the header call button) stops fitting on one line.
      The header call button stays visible down to 768px. */
+  .site-header__inner {
+    padding-right: var(--pc-column-edge);
+  }
+
+  .site-nav {
+    margin-left: auto;
+  }
+
   .site-nav__toggle {
     display: inline-flex;
     align-items: center;
@@ -940,6 +958,11 @@
   .site-nav__quote {
     margin-top: 12px;
   }
+
+  .site-nav__list .button {
+    padding: 12px 24px;
+    text-align: center;
+  }
 }
 
 @media (max-width: 1023px) {
@@ -950,12 +973,13 @@
 
 @media (max-width: 768px) {
   .site-header__inner {
-    min-height: 64px;
+    min-height: 76px;
     gap: 12px;
   }
 
-  .site-header__logo img {
-    width: 164px;
+  .site-header__logo {
+    flex-basis: min(60vw, 260px);
+    min-width: 0;
   }
 
   .call-cue--header {
@@ -1047,5 +1071,12 @@
 
   html {
     scroll-behavior: auto;
+  }
+}
+
+/* On the narrowest phones the phone number alone is wider than the screen at the full size. */
+@media (max-width: 344px) {
+  .page-head__title--phone {
+    font-size: 2.25rem;
   }
 }

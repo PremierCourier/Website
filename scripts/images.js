@@ -13,6 +13,9 @@ const SMALL_WIDTH = 480; // phones: a ~320 CSS px slot at 1.5x
 // Fixed-size images drawn at half their source width (the header/footer logo): they get a 1x
 // variant and density descriptors, so 1x screens skip the 2x file.
 const DENSITY = new Set(['logo']);
+// The 2x file is always drawn at half size or less, which hides stronger compression. The logo
+// loads alongside the headline on phones, so its weight shows up directly in LCP.
+const DENSE_AVIF = { quality: 40, effort: 9, chromaSubsampling: '4:2:0' };
 
 export async function processImages(srcDir, outDir, publicPrefix) {
   await mkdir(outDir, { recursive: true });
@@ -46,11 +49,11 @@ export async function processImages(srcDir, outDir, publicPrefix) {
     const base = sharp(input).rotate().toColourspace('srgb').resize({ width, withoutEnlargement: true });
 
     await Promise.all([
-      base.clone().avif({ quality: 55, effort: 6 }).toFile(path.join(outDir, `${name}.avif`)),
+      base.clone().avif(DENSITY.has(name) ? DENSE_AVIF : { quality: 55, effort: 6 }).toFile(path.join(outDir, `${name}.avif`)),
       base.clone().webp({ quality: 80 }).toFile(path.join(outDir, `${name}.webp`)),
       fallbackExt === 'png'
         ? // Large PNG fallbacks (renders) are quantized; small ones (the logo) stay lossless.
-          base.clone().png({ compressionLevel: 9, palette: width > 400, quality: 90, dither: 0.8 }).toFile(path.join(outDir, `${name}.png`))
+          base.clone().png({ compressionLevel: 9, palette: width > 400 && !DENSITY.has(name), quality: 90, dither: 0.8 }).toFile(path.join(outDir, `${name}.png`))
         : base.clone().jpeg({ quality: 80, mozjpeg: true }).toFile(path.join(outDir, `${name}.jpg`)),
     ]);
 

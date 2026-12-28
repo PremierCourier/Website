@@ -71,7 +71,7 @@
   --pc-reading: 680px;
   --pc-gutter: 24px;
   --pc-section: clamp(64px, 8vw, 120px);
-  --pc-header-h: 76px;
+  --pc-header-h: 96px;
   --pc-bar-h: 56px;
 
   /* Motion */

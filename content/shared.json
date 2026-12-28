@@ -91,6 +91,10 @@
       {
         "label": "Real Estate Documents",
         "route": "/services/real-estate-documents/"
+      },
+      {
+        "label": "Personal Deliveries",
+        "route": "/services/personal-deliveries/"
       }
     ],
     "areas": [
